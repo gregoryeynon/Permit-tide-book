@@ -200,7 +200,7 @@ body>#gosec{order:4}
 .weekbar input[type=date]{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink,inherit);min-height:44px}
 .weekbar .wk{min-height:44px;padding:0 14px;width:auto}
 @media(max-width:600px){.sbanner{min-height:200px;border-radius:14px}.sbanner h2{padding:14px 16px}}
-.sbanner[data-rot] .sbimg{opacity:0;transition:opacity 1.2s ease-in-out}
+.sbanner[data-rot] .sbimg{opacity:0;transition:opacity .9s ease-in-out}
 .sbanner[data-rot] .sbimg.on{opacity:1}
 .sbanner[data-rot] .sbimg.snap{transition:none}
 @media (prefers-reduced-motion:reduce){.sbanner[data-rot] .sbimg{transition:none}}
@@ -2740,7 +2740,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=69;
+ const PTB_BUILD=70;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
@@ -2860,7 +2860,26 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
  var banners=[].slice.call(document.querySelectorAll(".sbanner[data-rot]"));
  if(!banners.length)return;
  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;
- var HOLD=4000,FADE=1200,RETRY=1500;
+ var HOLD=2500,FADE=900,RETRY=1500;
+ /* Every banner cycles through every photo in the app, a new one each 2.5 s
+    (the two video clips keep their own length). Each banner starts on its own
+    photos and then walks on through the other banners' photos, so at any moment
+    the banners show different pictures. Copies load only when their turn comes. */
+ (function(){
+  var pool=[],starts=[];
+  banners.forEach(function(b){starts.push(pool.length);[].slice.call(b.querySelectorAll(".sbimg")).forEach(function(el){pool.push(el);});});
+  var N=pool.length;
+  banners.forEach(function(b,bi){
+   var own=b.querySelectorAll(".sbimg"),last=own[own.length-1],frag=document.createDocumentFragment();
+   for(var k=own.length;k<N;k++){
+    var el=pool[(starts[bi]+k)%N].cloneNode(true);
+    el.classList.remove("on","snap");
+    if(!el.getAttribute("data-src")&&el.getAttribute("src")){el.setAttribute("data-src",el.getAttribute("src"));el.removeAttribute("src");}
+    frag.appendChild(el);
+   }
+   last.parentNode.insertBefore(frag,last.nextSibling);
+  });
+ })();
  function isVid(el){return el.tagName==="VIDEO";}
  function play(v){try{v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}}
  function load(el){
@@ -2914,7 +2933,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
    if(v&&!document.hidden){
     var nn=nextIdx();if(nn>=0)load(s[nn]);
     if(isVid(cur))play(cur);
-    plan(first?HOLD+bi*700:+(cur.dataset.hold||HOLD));first=false;
+    plan(first?HOLD+(bi%4)*(HOLD/4):+(cur.dataset.hold||HOLD));first=false;
    }else{
     if(t){clearTimeout(t);t=null;}
     if(isVid(cur))cur.pause();
