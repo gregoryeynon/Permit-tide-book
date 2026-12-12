@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-11T10:59:09Z",
+ "updated": "2026-12-12T17:20:39Z",
  "scanned": {
   "tail": [
    25,
@@ -474,7 +474,11 @@
    "y": "2024-12",
    "t": "Chasing the Holy Grail",
    "s": "Interview with Christiaan Pretorius, the former FlyCastaway guide who has chased permit around the world.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no43/226"
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no43/226",
+   "k": [
+    "Make the first shot count: skip practice casts, and trust your fly, your cast and your gear (smooth drag, sound leader, strong hook).",
+    "Match tackle to the place: thin line and small, easy-casting #4–#6 Alphlexo crabs for St Brandon's smaller fish; a 9–10wt and bigger crabs for large reef permit like Puerto Rico's."
+   ]
   },
   {
    "d": [
@@ -598,7 +602,11 @@
    "y": "2023-12",
    "t": "Farquhar: Surf's Up in the Seychelles",
    "s": "Six anglers wading and poling Farquhar's flats from the atoll's ten-angler guesthouse.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no39/12"
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no39/12",
+   "k": [
+    "Bring a spread of rod weights: the week mixes GT, bumphead parrotfish, bonefish and permit, often on the same day.",
+    "Surf sessions on the reef edge are short and tide-bound; fish them early on the incoming tide before the water gets too deep to wade."
+   ]
   },
   {
    "d": [

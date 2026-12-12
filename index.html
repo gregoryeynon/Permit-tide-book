@@ -306,6 +306,7 @@ details.rhow{margin:6px 0 12px}details.rhow summary{cursor:pointer;font-weight:6
 .mission .mk{font-weight:700;font-size:15px;color:#f07a5e;margin:0 0 8px}
 .mission h2{color:#fff;font-size:clamp(30px,4.2vw,50px);line-height:1.04;max-width:22ch;margin:0 0 14px}
 .mission p{font-size:17px;line-height:1.55;max-width:68ch;margin:0 0 10px;color:#e3d9c6}
+.mission .mwhy{margin:clamp(14px,2vw,20px) 0 0;padding-top:clamp(12px,1.8vw,16px);border-top:1px solid rgba(233,224,207,.16);max-width:72ch}
 .mission .em{color:#fff;font-weight:600}
 .mquote{margin:0;padding:clamp(14px,2vw,20px) clamp(16px,2.4vw,24px);border-left:4px solid #f07a5e;background:rgba(255,255,255,.04);border-radius:0 14px 14px 0}
 .quoteband .mquote{max-width:1240px;margin:0 auto;background:#0e0f10;color:#e9e0cf;box-shadow:0 22px 54px -24px rgba(0,0,0,.6)}
@@ -679,6 +680,7 @@ body>nav.quick{order:3}
    </div>
    <img class="mmark" src="images/mark.webp" width="300" height="198" alt="" width="300" height="198">
   </div>
+  <p class="mwhy">This app won&#8217;t catch you a permit. Nothing will but time on the flats, a good guide and a lot of refusals. All it does is help you show up when the water makes sense. It can&#8217;t make the cast, read the fish or earn the eat. That part belongs to you and to the guides who&#8217;ve spent years learning their water. We&#8217;ll never give out spots. This is here to get more people chasing permit, fishing with good guides and letting them go well.</p>
  </section>
 </div>
 <section class="band" id="destsec" hidden aria-label="Destination guide">
@@ -2740,7 +2742,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=70;
+ const PTB_BUILD=71;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
