@@ -1,0 +1,1592 @@
+{
+ "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
+ "updated": "2026-12-11T10:59:09Z",
+ "scanned": {
+  "tail": [
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68
+  ],
+  "itl": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51
+  ],
+  "mission": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ]
+ },
+ "items": [
+  {
+   "d": [
+    "asc"
+   ],
+   "m": "In the Loop",
+   "i": "51",
+   "w": "Winter 2026",
+   "y": "2026-12",
+   "t": "Mexican Weed Addiction",
+   "a": "Matt Harris",
+   "s": "How the sargassum now drifting into Ascension Bay has changed its famously hard permit fishing.",
+   "k": [
+    "The weed carries crabs and shrimp, and permit feeding along the weed lines are far more willing than the bay's usual fussy fish."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_fly_fishing_magazine_-_issue_51/138"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "50",
+   "w": "Fall 2026",
+   "y": "2026-09",
+   "t": "Cosmoledo, Again",
+   "a": "Rasmus Ovesen",
+   "s": "A return to Cosmoledo that produced personal bests in all of the Seychelles' big five, Indo-Pacific permit included.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no50/14",
+   "k": [
+    "Indo-Pacific permit at Cosmoledo are scarce and spooky, and you may get only one real chance in a trip, so be ready on the first shot.",
+    "The atoll rewards a second visit: the writer's best fish of all five headline species came on a return trip."
+   ]
+  },
+  {
+   "d": [
+    "roq"
+   ],
+   "m": "In the Loop",
+   "i": "50",
+   "w": "Fall 2026",
+   "y": "2026-09",
+   "t": "Los Roques: A Tropical Fly Fishing Paradise under Pressure",
+   "s": "Triggerfish, parrotfish and big permit in Los Roques, and the pressure the archipelago faces.",
+   "k": [
+    "Permit here like the pancake flats: raised coral patches in the middle of the archipelago with deep water right alongside."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no50/237"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "58",
+   "w": "Jul/Aug 2026",
+   "y": "2026-07",
+   "t": "Omani Scenic Squats",
+   "s": "Two friends self-drive Oman's coast from Salalah toward Muscat for ten days, camping by wadis and walking beaches for Africanus and Indo-Pacific permit; they landed fifteen, plus milkfish.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_58/50",
+   "k": [
+    "Fishable permit beaches narrow quickly once tide, swell, wind and water clarity are factored in; big swell and dirty water ruled out many spots.",
+    "Where shrimp had washed up, permit and milkfish fed hard in the surf; shrimp patterns and orange crab flies drew the shots."
+   ]
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "58",
+   "w": "Jul/Aug 2026",
+   "y": "2026-07",
+   "t": "High Fives: Graham Hayward",
+   "a": "",
+   "s": "Rapid-fire Q&A with a Blue Safari guide who works Providence and the other outer Seychelles atolls.",
+   "k": [
+    "His saltwater must-haves include Kyle Simpson's permit Flexo, and orange Flexos come out almost every day on Providence."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_58/24"
+  },
+  {
+   "d": [
+    "kw"
+   ],
+   "m": "Tail",
+   "w": "May 2026",
+   "t": "Tomorrow's legends are on the water today",
+   "a": "T. Edward Nickens",
+   "s": "Profile of Big Pine Key guide Brandon Cyr: tournament permit guide, Mike Ward's regular guide, and a hand in permit tagging studies.",
+   "u": "https://www.tailflyfishing.com/tomorrows-legends-water-today/",
+   "y": "2026-05"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "57",
+   "w": "May/June 2026",
+   "y": "2026-05",
+   "t": "Cosmo Man",
+   "a": "",
+   "s": "A profile of Cameron Musgrave, the South African guide who spent seventeen seasons in the Seychelles outer islands, most of them helping build the Astove and Cosmoledo programs.",
+   "k": [
+    "He caught his first permit on St Joseph Atoll in his first Farquhar season and his biggest at Cosmoledo, so the outer atolls are worth a permit rod alongside the GT gear.",
+    "Cameron Musgrave isn't in the app's guide list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_57/70"
+  },
+  {
+   "d": [
+    "tur"
+   ],
+   "m": "In the Loop",
+   "t": "Turneffe Island Resort",
+   "s": "Lodge guide to Turneffe Island Resort: permit peak March to May, with big permit (to 50 lb or so) on Elbow Reef.",
+   "k": [
+    "At Elbow Reef the guides fish a heavy pink epoxy crab they call the Pizza Fly; bring a 10-weight, or a 12 for the biggest fish.",
+    "Clear lines: floating or intermediate when permit feed high, fast-sinking when they sit deep. Expect break-offs on coral once 30 yards of backing are out."
+   ],
+   "u": "https://intheloopmag.com/turneffe-island-resort/",
+   "y": "2026-03"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "In the Loop",
+   "t": "Salalah, Oman",
+   "s": "Guide to fishing Salalah with Arabian Fly for Africanus and Indo-Pacific permit.",
+   "k": [
+    "Africanus tail in big schools in the shallows in the mornings; the guides supply the flies. Bring crab and shrimp patterns, brush flies and Clousers too.",
+    "Indo-Pacific permit from the beach mean hiking to remote stretches and running down tailing fish; a 9-ft 8-weight with a floating line suits them. For Africanus, a 10-weight with a clear intermediate or sinking tip."
+   ],
+   "u": "https://intheloopmag.com/salalah-oman/",
+   "y": "2026-03"
+  },
+  {
+   "d": [
+    "cy"
+   ],
+   "m": "In the Loop",
+   "i": "48",
+   "w": "Spring 2026",
+   "y": "2026-03",
+   "t": "Blue Yonder: Wild Musings on an Angling Utopia in Remote Northern Australia",
+   "s": "Five September days at The Cape Lodge near Weipa: schools of daisy-chaining anak permit, golden trevally and cobia, in the season the lodge reached a record 201 permit.",
+   "k": [
+    "Guides on the trip included Exmouth-based Brody Sutton and Cooper Watson, alongside the lodge's founder Josh Hutchins."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_fly_fishing_magazine_-_issue_48/218",
+   "a": "Bessie Hudgens"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "55",
+   "w": "Jan/Feb 2026",
+   "y": "2026-01",
+   "t": "Sey You Sey Me: Seychelles tides",
+   "s": "A Seychelles guide answers whether to book a spring-tide or neap-tide week.",
+   "k": [
+    "If permit are the goal, book a neap-tide week."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_55/31"
+  },
+  {
+   "d": [
+    "xc"
+   ],
+   "m": "In the Loop",
+   "i": "47",
+   "w": "Winter 2025",
+   "y": "2025-12",
+   "t": "My Time at the Mayan Permit Tournament",
+   "a": "Emily Rodger",
+   "s": "Notes from the Mayan Permit Tournament at XFlats in Xcalak, and how the lodge's owner built the event around the village and its guides.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no47/54",
+   "k": [
+    "XFlats sits just outside Xcalak, a village of about 400, a short walk from the barrier reef, with shots at permit, bonefish, tarpon and snook.",
+    "The tournament honors veteran local guide Alejandro \"Sandflea\" Vega Cruz and is run to put money back into the village."
+   ]
+  },
+  {
+   "d": [
+    "ack"
+   ],
+   "m": "In the Loop",
+   "i": "47",
+   "w": "Winter 2025",
+   "y": "2025-12",
+   "t": "Crooked & Acklins: The Forgotten Atoll",
+   "s": "Vast, empty bonefish flats on Crooked and Acklins, with few comforts ashore.",
+   "k": [
+    "Without a skiff you're limited to a handful of hard-fished flats near the road; the good water needs a boat and a guide, which is where the lodge comes in."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no47/152"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "54",
+   "w": "Nov/Dec 2025",
+   "y": "2025-11",
+   "t": "Bats on the Flats",
+   "s": "Odd flats species and new patterns, including a permit fly based on a brittle star.",
+   "k": [
+    "The brittle-star fly came from finding them in a permit's stomach."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_54/90"
+  },
+  {
+   "d": [
+    "kw",
+    "mk",
+    "bb"
+   ],
+   "m": "The Mission",
+   "i": "54",
+   "w": "Nov/Dec 2025",
+   "y": "2025-11",
+   "t": "High Fives: Noah Thompson",
+   "a": "",
+   "s": "Q&A with a travelling guide whose year takes in the Florida Keys, Oman, Baja and the Maldives.",
+   "k": [
+    "Strong Arm Merkin variants make his short list of saltwater flies."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_54/25"
+  },
+  {
+   "d": [
+    "roq"
+   ],
+   "m": "In the Loop",
+   "i": "46",
+   "w": "Fall 2025",
+   "y": "2025-09",
+   "t": "Los Roques: The Saltwater Fly Fishing Paradise Where Dreams Begin",
+   "a": "Nicola Vitali",
+   "s": "Guide to Los Roques: excellent bonefishing, triggers and parrotfish, and permit that are as hard here as anywhere.",
+   "k": [
+    "Permit are spotted from the boat and then stalked on foot."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_fly_fishing_magazine_-_issue_46/53"
+  },
+  {
+   "d": [
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "53",
+   "w": "Sep/Oct 2025",
+   "y": "2025-09",
+   "t": "High Fives: Juan Rossouw",
+   "a": "",
+   "s": "Q&A with a FlyCastaway guide who splits his year between St Brandon's and KwaZulu-Natal.",
+   "k": [
+    "For the flats he carries Milan's Merkin and white or tan Flexos."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_53/20"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "52",
+   "w": "Jul/Aug 2025",
+   "y": "2025-07",
+   "t": "Wayne's Worlds",
+   "s": "Profile of Wayne Haselau, one of the Seychelles' veteran flats guides.",
+   "k": [
+    "Wayne Haselau isn't listed in the app yet."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_issue_52/56"
+  },
+  {
+   "d": [
+    "gdl"
+   ],
+   "m": "In the Loop",
+   "i": "45",
+   "w": "Summer 2025",
+   "y": "2025-06",
+   "t": "Guadeloupe: Bonefishing in the French West Indies",
+   "a": "Fin Chasers Media",
+   "s": "Guadeloupe as a flats trip with home comforts: big bonefish, big snook, tarpon and a few permit.",
+   "k": [
+    "Shrimp patterns such as a mantis shrimp outfish crabs here, even for permit."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_fly_fishing_magazine_-_issue_45/51"
+  },
+  {
+   "d": [
+    "kw"
+   ],
+   "m": "Tail",
+   "w": "May 2025",
+   "t": "One More",
+   "s": "Mike Ward passes Del Brown's 513 permit on fly, fishing with Key West guide Brandon Cyr.",
+   "k": [
+    "Cyr calls each cast by clock position and distance, so Ward can make the shot before he sees the fish.",
+    "For a permit swimming away, land the fly well past it, strip in short pulses, then stop dead and let it sink when the guide says so."
+   ],
+   "u": "https://www.tailflyfishing.com/one-more/",
+   "y": "2025-05"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "In the Loop",
+   "i": "43",
+   "w": "Winter 2024",
+   "y": "2024-12",
+   "t": "Chasing the Holy Grail",
+   "s": "Interview with Christiaan Pretorius, the former FlyCastaway guide who has chased permit around the world.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no43/226"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "48",
+   "w": "Nov/Dec 2024",
+   "y": "2024-11",
+   "t": "High Fives: Greg Maxwell",
+   "a": "",
+   "s": "Q&A with a guide who has skippered boats off Oman's Cliffwash for africanus permit.",
+   "k": [
+    "Stu Webb's Love Mussel is first on his list, and he uses it for more than africanus."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_48_webmag_2024/27"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "In the Loop",
+   "i": "42",
+   "w": "Fall 2024",
+   "y": "2024-09",
+   "t": "In Search of Salalah's Fickle Permit",
+   "a": "Trevor Skinner and Nick Bowles",
+   "s": "Salalah for Africanus permit, with Indo-Pacific permit along the beaches when they show.",
+   "k": [
+    "Dhofar's Khareef monsoon brings wind and rain from late May to the end of September, so plan trips outside it."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no42-2/117"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "41",
+   "w": "Summer 2024",
+   "y": "2024-06",
+   "t": "Farquhar",
+   "a": "Keith Rose-Innes",
+   "s": "Farquhar is known for GTs and bumpheads, but it has real Indo-Pacific permit too.",
+   "k": [
+    "Permit use the same flats as the bonefish, and one appeared riding a stingray as it dug for crabs, so watch the rays."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no41/25"
+  },
+  {
+   "d": [
+    "cy"
+   ],
+   "m": "In the Loop",
+   "i": "41",
+   "w": "Summer 2024",
+   "y": "2024-06",
+   "t": "Australia: A Fly Angler's El Dorado",
+   "s": "Western Cape York's mix of barramundi, GTs and both Australian permit species, anak and Indo-Pacific.",
+   "k": [
+    "A 9-weight covers most of it; bring a 12 for the big fish and something lighter for permit and triggers."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no41/132"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "44",
+   "w": "Mar/Apr 2024",
+   "t": "Meet the Farquhars",
+   "a": "Ewan Naude",
+   "s": "A late-November week on Farquhar with Alphonse Fishing Co. guides, mostly hunting GTs on sand, coral and surf, plus bumphead, emperors and grouper; one permit ate only after many refusals, then broke off.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_44_digital/40",
+   "y": "2024-03",
+   "k": [
+    "GT action is best on a dropping tide just after spring highs; the famous tern-hunting GTs show in Sept–Oct, not late November.",
+    "Permit are a side target here: guides look for them in high-water areas, and expect many presentations before one eats. Heavy mono leaders save fish in coral."
+   ]
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "43",
+   "w": "Jan/Feb 2024",
+   "y": "2024-01",
+   "t": "High Fives: Cullan Ashby",
+   "a": "",
+   "s": "Q&A with a Zimbabwean guide who works Indian Ocean flats and Atlantic salmon rivers.",
+   "k": [
+    "His own Flexos are on his must-have list, along with the ones he borrows from Kyle Simpson."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_43_web/34"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "39",
+   "w": "Winter 2023",
+   "y": "2023-12",
+   "t": "The Midas Touch: How to Tackle Indo-Pacific Permit",
+   "a": "Rasmus Ovesen",
+   "s": "How-to on Indo-Pacific permit, the hardest of the four permit species, drawn from the Alphonse guides.",
+   "k": [
+    "Their eyesight is sharp and they refuse most flies, so expect fewer real chances than with Atlantic permit."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no39/85"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "39",
+   "w": "Winter 2023",
+   "y": "2023-12",
+   "t": "Farquhar: Surf's Up in the Seychelles",
+   "s": "Six anglers wading and poling Farquhar's flats from the atoll's ten-angler guesthouse.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no39/12"
+  },
+  {
+   "d": [
+    "amb",
+    "tur",
+    "pa",
+    "tob",
+    "pg"
+   ],
+   "m": "Tail",
+   "i": "68",
+   "w": "Nov–Dec 2023",
+   "t": "Cowboy Sh*t in Belize",
+   "s": "Belize trip feature.",
+   "u": "https://www.mydigitalpublication.com/view/tail-fly-fishing-magazine/tail-fly-fishing-magazine/issue-68-november-december-2023",
+   "y": "2023-11"
+  },
+  {
+   "d": [
+    "asc"
+   ],
+   "m": "The Mission",
+   "i": "42",
+   "w": "Nov/Dec 2023",
+   "y": "2023-11",
+   "t": "Monk Mode Mexico",
+   "a": "Peter Coetzee",
+   "s": "Peter Coetzee trades solo wading for a guided skiff at the Palometa Club, Ascension Bay, and its big Atlantic permit.",
+   "k": [
+    "He describes getting several shots at big permit every day; the hard part was his own nerves."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_42_webmag/69"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "42",
+   "w": "Nov/Dec 2023",
+   "y": "2023-11",
+   "t": "High Fives: Liam van der Merwe",
+   "a": "",
+   "s": "Q&A with a former competition angler whose guiding takes in the Orange River, Angola and the Seychelles.",
+   "k": [
+    "He rates the Alphlexo crab because almost everything on the flats takes it."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_42_webmag/34"
+  },
+  {
+   "d": [
+    "*",
+    "aba"
+   ],
+   "m": "In the Loop",
+   "i": "38",
+   "w": "Fall 2023",
+   "y": "2023-09",
+   "t": "Targeting Permit: The Longest Drought",
+   "a": "Christiaan Pretorius",
+   "s": "A guide's long losing streak with permit, which started after he caught his first on his very first day at Abaco Lodge.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no38/52"
+  },
+  {
+   "d": [
+    "cy"
+   ],
+   "m": "The Mission",
+   "i": "41",
+   "w": "Sep/Oct 2023",
+   "y": "2023-09",
+   "t": "Dingo's Revenge",
+   "a": "Stu Webb",
+   "s": "Seychelles and Oman guide Stu Webb on the client side, for golden trevally and Anak permit on Cape York.",
+   "k": [
+    "The permit rod carried 20-lb tippet and a 1/0 Flexo crab."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_41_webmag/86"
+  },
+  {
+   "d": [
+    "amb",
+    "tur",
+    "pa",
+    "tob",
+    "pg"
+   ],
+   "m": "Tail",
+   "i": "66",
+   "w": "Jul–Aug 2023",
+   "t": "Drew Chicone's Flies for Belize",
+   "a": "Drew Chicone",
+   "s": "Saltwater tier Drew Chicone's patterns for the Belize flats.",
+   "u": "https://www.mydigitalpublication.com/view/tail-fly-fishing-magazine/tail-fly-fishing-magazine/issue-66-july-august-2023",
+   "y": "2023-07"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "40",
+   "w": "Jul/Aug 2023",
+   "y": "2023-07",
+   "t": "High Fives: Alex Quatre",
+   "a": "",
+   "s": "Q&A with one of the Seychelles' most experienced guides, from Alphonse Fishing Co. (now Blue Safari Fly Fishing).",
+   "k": [
+    "He puts the Alphlexo first in the Indian Ocean, for permit as well as bonefish and triggers."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_40_web/32"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "39",
+   "w": "May/Jun 2023",
+   "y": "2023-05",
+   "t": "The 4th Permit",
+   "a": "Oliver White and Jako Lucas",
+   "s": "Oliver White and Jako Lucas chase Trachinotus africanus, the fourth permit species, in Oman; the trip became an F3T film.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_39_web/66"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "The Mission",
+   "i": "38",
+   "w": "Mar/Apr 2023",
+   "y": "2023-03",
+   "t": "The Permit Curse",
+   "a": "Oliver White",
+   "s": "Oliver White's long struggle to land a permit on camera.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_38_issuu/85"
+  },
+  {
+   "d": [
+    "sey",
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "37",
+   "w": "Jan/Feb 2023",
+   "y": "2023-01",
+   "t": "High Fives: Stu Webb",
+   "a": "",
+   "s": "Q&A with a guide who works the Seychelles flats and also guides in Oman and Gabon.",
+   "k": [
+    "Custom Flexos tied by fellow guides Kyle Simpson and Cullan Ashby make his list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_37_webmag/25"
+  },
+  {
+   "d": [
+    "roq"
+   ],
+   "m": "In the Loop",
+   "i": "34",
+   "w": "Fall 2022",
+   "y": "2022-09",
+   "t": "Out-Triggered on Los Roques",
+   "s": "A week of triggerfish, tarpon, snook and permit in Los Roques with guide Oswar.",
+   "k": [
+    "Los Roques permit run big, often 20–40 lb. In the mangrove lagoons they fished 8-weights with 20-lb tippet."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no34-3/238"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "34",
+   "w": "Fall 2022",
+   "y": "2022-09",
+   "t": "Seychelles: Tropical Escapism in the Indian Ocean",
+   "a": "Rasmus Ovesen",
+   "s": "Seychelles flats feature.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no34-3/36"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "35",
+   "w": "Sep/Oct 2022",
+   "y": "2022-09",
+   "t": "High Fives: Kyle Simpson",
+   "a": "",
+   "s": "Q&A with a long-serving Seychelles guide, fly tier and Indo-Pacific permit specialist.",
+   "k": [
+    "His must-haves include an Alphlexo he ties himself and the Spawning Shrimp."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_35_web/31"
+  },
+  {
+   "d": [
+    "asc"
+   ],
+   "m": "Tail",
+   "i": "60",
+   "w": "Jul–Aug 2022",
+   "t": "Ascension Bay",
+   "s": "Feature on Ascension Bay.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=753166",
+   "y": "2022-07"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "34",
+   "w": "Jul/Aug 2022",
+   "y": "2022-07",
+   "t": "Oman: The Baptism",
+   "a": "Josh Collins",
+   "s": "A Qatar-based Canadian's first permit, tailing off a desert beach in Oman, on flies he tied himself.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_34_web_mag/62"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "58",
+   "w": "Mar–Apr 2022",
+   "t": "Permit On Top",
+   "u": "https://www.mydigitalpublication.com/publication/?i=737696",
+   "y": "2022-03"
+  },
+  {
+   "d": [
+    "xc"
+   ],
+   "m": "The Mission",
+   "i": "32",
+   "w": "Mar/Apr 2022",
+   "y": "2022-03",
+   "t": "The Moments In Between",
+   "a": "Jeff Tyser",
+   "s": "Paddling and wading the calf-deep flats of Chetumal Bay, DIY, for bonefish and tailing permit.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_32_web/32"
+  },
+  {
+   "d": [
+    "gua"
+   ],
+   "m": "The Mission",
+   "i": "31",
+   "w": "Jan/Feb 2022",
+   "y": "2022-01",
+   "t": "High Fives: Luke Pannell",
+   "a": "",
+   "s": "Q&A with a guide whose career runs from Guanaja with Fish 4 Change to the flats of Sudan.",
+   "k": [
+    "A tan Alphlexo crab heads his saltwater list, ahead of the EP Spawning Shrimp."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/mission_issue_31_issuu/26"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "56",
+   "w": "Nov–Dec 2021",
+   "t": "Path of the Permit",
+   "u": "https://www.mydigitalpublication.com/view/tail-fly-fishing-magazine/tail-fly-fishing-magazine/issue-56-nov-dec-2021",
+   "y": "2021-11"
+  },
+  {
+   "d": [
+    "sey",
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "30",
+   "w": "Nov/Dec 2021",
+   "y": "2021-11",
+   "t": "High Fives: Nic Isabelle",
+   "a": "",
+   "s": "Q&A with a FlyCastaway guide whose seasons include Providence and St Brandon's.",
+   "k": [
+    "He names the Merkin Crab as a fly that everything on the flats will eat."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_30_web/26"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "30",
+   "w": "Fall 2021",
+   "y": "2021-09",
+   "t": "Providence Atoll",
+   "s": "Providence Atoll, where GTs shadow feeding rays the way permit do.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no30-2/86"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "28",
+   "w": "Jul/Aug 2021",
+   "y": "2021-07",
+   "t": "Seychelles Smorgasbord",
+   "s": "The Fly Fishing Nation crew with Alphonse Fishing Co. (now Blue Safari Fly Fishing) guides at Cosmoledo, Alphonse and Farquhar.",
+   "k": [
+    "Cloud and slack tides kept them in the boat at first; wading the reef paid off once a strong incoming tide was pushing."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_28_webmag/50"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "27",
+   "w": "May/Jun 2021",
+   "y": "2021-05",
+   "t": "Packing for Poivre",
+   "a": "Stephan Dombaj Jnr",
+   "s": "Tackle for an Indo-Pacific permit trip to Poivre Atoll with Alphonse Fishing Co. (now Blue Safari Fly Fishing).",
+   "k": [
+    "He leans toward lighter, quieter setups (a 9-weight) for finicky Indo-Pacific permit."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_27_issuu/96"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "26",
+   "w": "Mar/Apr 2021",
+   "y": "2021-03",
+   "t": "High Fives: Scot de Bruyn",
+   "a": "",
+   "s": "Q&A with a guide of 16 seasons who works Norway's salmon rivers and the Seychelles flats.",
+   "k": [
+    "The original Flexo Crab from James Christmas and Alec Gerbec is on his list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_26_webmag/24"
+  },
+  {
+   "d": [
+    "sey",
+    "kw",
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "26",
+   "w": "Mar/Apr 2021",
+   "y": "2021-03",
+   "t": "Slamboo",
+   "a": "Nick Bowles",
+   "s": "A Dubai-based angler tries for a slam of GT, permit and tarpon on modern Thomas & Thomas bamboo rods, from Astove in the Seychelles to the Lower Keys.",
+   "k": [
+    "On Astove the guide looked for permit in milky lagoon water with a 10-weight, 20 lb fluorocarbon and an Alphlexo crab, ready for a GT to show up close.",
+    "The writer helped open up fly fishing in Dubai and Oman, where permit turn up alongside GTs, queenfish and golden trevally."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_26_webmag/57"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "25",
+   "w": "Jan/Feb 2021",
+   "y": "2021-01",
+   "t": "Tour de Cosmo",
+   "s": "Cosmoledo trip feature.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_25_issuu/1"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "27",
+   "w": "Winter 2020",
+   "y": "2020-12",
+   "t": "Milkfish: Targeting the Fork-Tailed Devil",
+   "a": "Tarquin Millington-Drake",
+   "s": "A day hunting milkfish on St François Atoll at Alphonse, with a tribute to the South African guides who built the island's saltwater fishing.",
+   "k": [
+    "The same guide crew is credited with making Indo-Pacific permit catchable on fly and with the Flexo Crab, still a first-choice Seychelles permit pattern.",
+    "St François Atoll is the main fishing ground for the Alphonse group."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no27/18"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "24",
+   "w": "Nov/Dec 2020",
+   "y": "2020-11",
+   "t": "High Fives: Brendan Becker",
+   "a": "",
+   "s": "Q&A with a FlyCastaway guide whose seasons include Providence.",
+   "k": [
+    "He rates the Merkin Crab as a pattern that has lasted, and wants it tied on a strong hook."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_20mission_20issue_2024_20issuu/22"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "26",
+   "w": "2020",
+   "y": "2020-09",
+   "t": "Astove Atoll: Fly Fishing for the Masters of Destruction, Part 2",
+   "a": "Rasmus Ovesen",
+   "s": "Second part of a week at Astove: GTs on the flats, plus bones, triggers and permit.",
+   "k": [
+    "Tackle used: an 8-weight for bones and triggers, a 10-weight for permit and milkfish, and 12s for GTs, all on tropical floating lines."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no26_issuu/10"
+  },
+  {
+   "d": [
+    "xc"
+   ],
+   "m": "Tail",
+   "i": "48",
+   "w": "Jul–Aug 2020",
+   "t": "Journey to Xcalak",
+   "s": "Trip feature from Xcalak, at the southern end of Mexico's Caribbean coast.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=664093",
+   "y": "2020-07"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "48",
+   "w": "Jul–Aug 2020",
+   "t": "Problems with Permit",
+   "u": "https://www.mydigitalpublication.com/publication/?i=664093",
+   "y": "2020-07"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "25",
+   "w": "2020",
+   "y": "2020-06",
+   "t": "Astove Atoll: Fly Fishing for the Masters of Destruction, Part 1",
+   "a": "Rasmus Ovesen",
+   "s": "A week of GT fishing at Astove, with bonefish, triggers and permit on the side.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no25/10"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "46",
+   "w": "Mar–Apr 2020",
+   "t": "Permit research",
+   "s": "What scientists are learning about permit.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=650343",
+   "y": "2020-03"
+  },
+  {
+   "d": [
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "19",
+   "w": "Jan/Feb 2020",
+   "y": "2020-01",
+   "t": "St Brandon's",
+   "s": "St Brandon's feature.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue19_online/1"
+  },
+  {
+   "d": [
+    "amb",
+    "tur",
+    "pa",
+    "tob",
+    "pg"
+   ],
+   "m": "Tail",
+   "i": "44",
+   "w": "Nov–Dec 2019",
+   "t": "Belize",
+   "s": "Belize feature.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=627795",
+   "y": "2019-11"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "17",
+   "w": "Sep/Oct 2019",
+   "y": "2019-09",
+   "t": "Oman",
+   "s": "Sleeping rough on Oman's beaches to cast at permit in the shore break.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_17_issuu/25"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "17",
+   "w": "Sep/Oct 2019",
+   "y": "2019-09",
+   "t": "High Fives: Jeremy Rochester",
+   "a": "",
+   "s": "Q&A with a veteran guide whose career runs from Lesotho and the Zambezi to the Seychelles.",
+   "k": [
+    "The Alphlexo crab and the Spawning Shrimp are on his saltwater list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_17_issuu/18"
+  },
+  {
+   "d": [
+    "far"
+   ],
+   "m": "Tail",
+   "i": "42",
+   "w": "Jul–Aug 2019",
+   "t": "Faraway Keys, Honduras for Permit",
+   "s": "Permit on the remote Faraway Cayes off Honduras.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=592547",
+   "y": "2019-07"
+  },
+  {
+   "d": [
+    "sey",
+    "*"
+   ],
+   "m": "In the Loop",
+   "i": "21",
+   "w": "2019",
+   "y": "2019-06",
+   "t": "The Indo-Pacific: Would the Real Permit Please Stand Up?",
+   "s": "An outer-atoll guide compares Indo-Pacific and Atlantic permit.",
+   "k": [
+    "Look for permit on very shallow flats with a mottled bottom and turtle grass, and fish a fly you and your guide believe in."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no21/39"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "41",
+   "w": "May–Jun 2019",
+   "t": "Demystification of Permit",
+   "u": "https://www.mydigitalpublication.com/publication/?i=579438",
+   "y": "2019-05"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "15",
+   "w": "May/Jun 2019",
+   "y": "2019-05",
+   "t": "The St Francois Candy Shop",
+   "s": "St François Atoll feature.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_15_web/1"
+  },
+  {
+   "d": [
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "15",
+   "w": "May/Jun 2019",
+   "y": "2019-05",
+   "t": "High Fives: Milan Germishuizen",
+   "a": "",
+   "s": "Q&A with a St Brandon's flats guide.",
+   "k": [
+    "A tan merkin is his first saltwater pick; in his view every fish in the Indian Ocean will eat one."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_15_web/28"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "20",
+   "w": "2019",
+   "y": "2019-03",
+   "t": "Alphonse Island",
+   "s": "Alphonse's flats and reefs: Indo-Pacific permit, triggers, milkfish, GTs and big bonefish.",
+   "k": [
+    "Hunt permit on the sandy flats while they hold water; once the tide drains them the permit are gone and it's time for the outer reef."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no20/81"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "19",
+   "w": "2018",
+   "y": "2018-12",
+   "t": "Alphonse Island: A Tropical Fishing Paradise in the Seychelles",
+   "a": "Rasmus Ovesen",
+   "s": "Two Danish anglers work through bonefish, triggerfish and the rest of St François Atoll's cast, including permit, and lose more than they land.",
+   "k": [
+    "Expect permit as one of several flats species on St François, and plan the day around the tide: the guides used high water for triggerfish on the flats edges."
+   ],
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no19/84"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "38",
+   "w": "Nov–Dec 2018",
+   "t": "Wedding Day Permit",
+   "u": "https://www.mydigitalpublication.com/publication/?i=537774",
+   "y": "2018-11"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "12",
+   "w": "Nov/Dec 2018",
+   "y": "2018-11",
+   "t": "Permit Treasure Island",
+   "a": "Stu Webb",
+   "s": "Stu Webb on the permit of Astove's milky lagoon.",
+   "k": [
+    "Permit slip into the upper reaches of the lagoon; he ties the best permit flats to a solid coral barrier with deep water just off them."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_is_46fb6852ca8036/45"
+  },
+  {
+   "d": [
+    "tci"
+   ],
+   "m": "Tail",
+   "i": "37",
+   "w": "Sep–Oct 2018",
+   "t": "Mark Hatter: Turks & Caicos",
+   "s": "Turks & Caicos piece featuring Mark Hatter.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=519634",
+   "y": "2018-09"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "In the Loop",
+   "i": "17",
+   "w": "2018",
+   "y": "2018-06",
+   "t": "Cosmoledo, The Land of Giants",
+   "a": "Keith Rose-Innes",
+   "s": "Cosmoledo's GTs, milkfish, triggers and finicky Indo-Pacific permit.",
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no17/6"
+  },
+  {
+   "d": [
+    "oman"
+   ],
+   "m": "The Mission",
+   "i": "9",
+   "w": "May/Jun 2018",
+   "y": "2018-05",
+   "t": "Oman",
+   "s": "An early-December permit trip to the beaches of southern Oman, including the stretch Ray Montoya calls the Badlands.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_9_web/37"
+  },
+  {
+   "d": [
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "9",
+   "w": "May/Jun 2018",
+   "y": "2018-05",
+   "t": "High Fives: Russel de la Harpe",
+   "a": "",
+   "s": "Q&A with a young guide whose seasons include St Brandon's.",
+   "k": [
+    "He carries a tan Flexo with rubber legs and a big, heavy Merkin."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_9_web/20"
+  },
+  {
+   "d": [
+    "andr"
+   ],
+   "m": "Tail",
+   "i": "34",
+   "w": "Mar–Apr 2018",
+   "t": "Andros West Side Giants",
+   "s": "The big fish of Andros's remote west side.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=476463",
+   "y": "2018-03"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "34",
+   "w": "Mar–Apr 2018",
+   "t": "Permitopia",
+   "u": "https://www.mydigitalpublication.com/publication/?i=476463",
+   "y": "2018-03"
+  },
+  {
+   "d": [
+    "jdr",
+    "cl",
+    "zap"
+   ],
+   "m": "In the Loop",
+   "i": "16",
+   "w": "2018",
+   "y": "2018-03",
+   "t": "Cuba Like Never Before",
+   "a": "Stephan Gian Dombaj",
+   "s": "How Cuba's flats fishing was changing as the country opened up.",
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no16/10"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "8",
+   "w": "Mar/Apr 2018",
+   "y": "2018-03",
+   "t": "Backstage at Astove",
+   "s": "What a season guiding in the Seychelles is really like.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_misssion_issue__8_web/76"
+  },
+  {
+   "d": [
+    "jdr",
+    "cl",
+    "zap"
+   ],
+   "m": "Tail",
+   "i": "33",
+   "w": "Jan–Feb 2018",
+   "t": "Two Dollar Cigars – Cuba",
+   "s": "Cuba trip feature.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=463245",
+   "y": "2018-01"
+  },
+  {
+   "d": [
+    "exm"
+   ],
+   "m": "The Mission",
+   "i": "7",
+   "w": "Jan/Feb 2018",
+   "y": "2018-01",
+   "t": "Deus Exmouth Machina",
+   "a": "Conrad Botes",
+   "s": "Conrad Botes salvages a hurricane-hit trip to Exmouth and the Ningaloo Reef.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_is/38"
+  },
+  {
+   "d": [
+    "stb"
+   ],
+   "m": "The Mission",
+   "i": "7",
+   "w": "Jan/Feb 2018",
+   "y": "2018-01",
+   "t": "High Fives: Craig Richardson",
+   "a": "",
+   "s": "Q&A with FlyCastaway's head guide at St Brandon's.",
+   "k": [
+    "The Merkin and Puglisi's Spawning Shrimp are on his saltwater list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_fly_fishing_magazine_is/22"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "5",
+   "w": "Sep/Oct 2017",
+   "y": "2017-09",
+   "t": "High Fives: James Topham",
+   "a": "",
+   "s": "Q&A with a travelling guide often found at Alphonse in the Seychelles.",
+   "k": [
+    "Alec Gerbec's Alphlexo Crab and the Spawning Shrimp are on his saltwater list."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_5_web/18"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "5",
+   "w": "Sept/Oct 2017",
+   "y": "2017-09",
+   "t": "Providence",
+   "a": "Andre van Wyk",
+   "s": "A comic account of hunting a huge bumphead parrotfish on a tiny crab fly at Providence Atoll in the Seychelles.",
+   "k": [
+    "Providence's coral flats hold bumphead parrotfish rooting crabs out of the coral alongside triggerfish and permit, so pack small crab patterns."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_5_web/32"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "The Mission",
+   "i": "5",
+   "w": "Sept/Oct 2017",
+   "y": "2017-09",
+   "t": "Lefty Kreh",
+   "a": "",
+   "s": "Lefty Kreh in his own words on casting, the anglers he admired and a lifetime of fishing lessons.",
+   "k": [
+    "Lefty recalls Del Brown breaking the old rule of leading permit by a long way: Brown dropped his crab right on the fish's nose to provoke a reflex take."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_5_web/46"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "Tail",
+   "i": "30",
+   "w": "Jul–Aug 2017",
+   "t": "Cosmoledo",
+   "s": "Feature on Cosmoledo Atoll.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=419441",
+   "y": "2017-07"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "In the Loop",
+   "i": "13",
+   "w": "2017",
+   "y": "2017-06",
+   "t": "Dream Fish: Permit",
+   "s": "Profile of the Atlantic permit.",
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no13/186"
+  },
+  {
+   "d": [
+    "jdr",
+    "cl",
+    "zap"
+   ],
+   "m": "Tail",
+   "i": "29",
+   "w": "May–Jun 2017",
+   "t": "Cuba Bonefish Study",
+   "s": "Research on Cuba's bonefish.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=400557",
+   "y": "2017-05"
+  },
+  {
+   "d": [
+    "jdr",
+    "cl",
+    "zap"
+   ],
+   "m": "Tail",
+   "i": "29",
+   "w": "May–Jun 2017",
+   "t": "Cuban Shrimp Fly",
+   "s": "A shrimp pattern from Cuba.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=400557",
+   "y": "2017-05"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "3",
+   "w": "May/June 2017",
+   "y": "2017-05",
+   "t": "Master & Student",
+   "a": "Tudor Caradoc-Davies",
+   "s": "A profile of Arno Matthee, the South African guide who helped open Alphonse and the outer Seychelles atolls to fly fishing.",
+   "k": [
+    "Matthee was among the first to land Indo-Pacific permit on fly, and the first Alphonse fly boxes borrowed Caribbean crab patterns before local designs took over."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue__3_web/35"
+  },
+  {
+   "d": [
+    "stb",
+    "*"
+   ],
+   "m": "The Mission",
+   "i": "3",
+   "w": "May/June 2017",
+   "y": "2017-05",
+   "t": "Fluff: Putting Together the Perfect Flats Box",
+   "a": "MC Coetzer",
+   "s": "A guide's system for a flats fly box, built around carrying every pattern in several weights.",
+   "k": [
+    "Carry each permit fly in a range of weights: at St Brandon's he lost a shot at a permit feeding in a metre of fast water because nothing he had sank at the right speed."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue__3_web/70"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "27",
+   "w": "Jan–Feb 2017",
+   "t": "Permit Spawning Behavior",
+   "s": "How and when permit spawn.",
+   "u": "https://www.mydigitalpublication.com/publication/?i=369665",
+   "y": "2017-01"
+  },
+  {
+   "d": [
+    "sey"
+   ],
+   "m": "The Mission",
+   "i": "1",
+   "w": "Jan/Feb 2017",
+   "y": "2017-01",
+   "t": "Managing Chaos",
+   "a": "",
+   "s": "A profile of Keith Rose-Innes, the guide turned operator behind the Alphonse, Astove and Cosmoledo programs.",
+   "k": [
+    "He caps St François at about 12 rods and says permit and trigger catch rates there have climbed in recent seasons, a sign the limits work."
+   ],
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_1_webmag/41"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "26",
+   "w": "Nov–Dec 2016",
+   "t": "Permit Behavior",
+   "u": "https://www.mydigitalpublication.com/publication/?i=350845",
+   "y": "2016-11"
+  },
+  {
+   "d": [
+    "*"
+   ],
+   "m": "Tail",
+   "i": "25",
+   "w": "Sep–Oct 2016",
+   "t": "A Passion for Permit",
+   "u": "https://www.mydigitalpublication.com/publication/?i=329652",
+   "y": "2016-09"
+  }
+ ]
+}
