@@ -225,6 +225,41 @@ details.rhow{margin:6px 0 12px}details.rhow summary{cursor:pointer;font-weight:6
 .fcstat{font-size:13px;color:var(--mute);margin:4px 4px 0}
 .fcstat .lnk{min-height:28px;padding:0 6px;font-size:13px;border:none;text-decoration:underline;color:var(--deep)}
 .cond{display:grid;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.ingr{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.ingr>summary{cursor:pointer;padding:10px 12px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.ingr>summary::-webkit-details-marker{display:none}
+.ingr>summary::after{content:"+";color:var(--mute);font-weight:500}
+.ingr[open]>summary::after{content:"\2013"}
+.ingr .ib{padding:0 12px 12px}
+.ingr table{width:100%;border-collapse:collapse;font-size:13.5px}
+.ingr th,.ingr td{text-align:left;padding:6px 6px;border-top:1px solid var(--line);vertical-align:top}
+.ingr th{font-weight:600;color:var(--mute);font-size:12px}
+.ingr .parts td:first-child{font-weight:600;white-space:nowrap}
+.ingr .parts td:nth-child(2){text-align:right;font-weight:600}
+.ingr .parts tr.d td{border-top:0;padding-top:0;color:var(--mute);font-size:12.5px;white-space:normal;font-weight:400;text-align:left}
+.ingr .hrs{overflow-x:auto;margin-top:10px;-webkit-overflow-scrolling:touch}
+.ingr .hrs table{min-width:440px}
+.ingr .hrs td{white-space:nowrap}
+.ingr tr.dk td{color:var(--mute)}
+.ingr tr.pw td{background:rgba(232,140,48,.13)}
+.ingr .ibn{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.ingr h4{margin:12px 0 4px;font-size:14px}
+.sch{overflow-x:auto;margin-top:14px;-webkit-overflow-scrolling:touch}
+.sch table{border-collapse:separate;border-spacing:3px;min-width:680px;width:100%;font-size:12px;table-layout:fixed}
+.sch th,.sch td{text-align:center;padding:6px 2px;border-radius:7px;line-height:1.25}
+.sch thead th{font-weight:600;color:var(--mute)}
+.sch thead th.now{color:var(--ink)}
+.sch tbody th{text-align:left;font-weight:600;width:108px;padding-left:0}
+.sch tbody th,.sch thead th:first-child{position:sticky;left:0;z-index:1;background:var(--bg)}
+.sch td{background:var(--card);border:1px solid var(--line)}
+.sch td.s0{opacity:.55}.sch td.s1{background:rgba(232,140,48,.08)}.sch td.s2{background:rgba(232,140,48,.2)}.sch td.s3{background:rgba(232,140,48,.36)}.sch td.s4{background:rgba(232,140,48,.55);font-weight:700}
+.sch td.sp2{background:rgba(47,111,214,.32);font-weight:700}.sch td.sp1{background:rgba(47,111,214,.16)}
+.sch td.span{text-align:left;padding-left:8px;color:var(--mute)}
+.sch td.wx{font-size:11px}
+.sch td.now{outline:2px solid var(--acc);outline-offset:-2px}
+.schn{font-size:12.5px;color:var(--mute);margin:8px 0 0}
+.schn li{margin:3px 0}
+
 .cond .row2{display:flex;justify-content:space-between;gap:10px;font-size:15px}.cond .row2 span{color:var(--mute)}.cond .row2 b{font-weight:600;text-align:right}
 .sugg{font:600 14px Barlow,sans-serif;min-height:40px;padding:0 14px;border-radius:999px;background:var(--acc2);border-color:var(--acc);color:var(--ink);justify-self:start}
 .cell .lv{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--good);margin-left:3px;vertical-align:middle}
@@ -1019,6 +1054,8 @@ body>nav.quick{order:3}
    <li><b>Weekly ranking.</b> Each destination is scored day by day across the 7 days you pick, then averaged. <b>Season</b> (30%) blends the monthly ratings smoothly, so mid-month weeks differ from month-starts. <b>Weather</b> (20%) uses the live forecast for days it covers (sunshine as a share of daylight, and average wind). After that it is climate, weighing how likely that week of the year is to bring hurricanes (Atlantic peak around September 10), cold fronts (peak mid-January in the Keys, Bahamas and Yucatán), Christmas and midsummer trade winds in the eastern Caribbean, rainy-season cloud, Indian Ocean southeast trades and cyclones, Oman's khareef, and northern Australia's wet season. <b>Tides and moon</b> (25%) use the real tide curve where one exists; elsewhere, small-tide Caribbean flats score a little better on spring tides, the Bahamas more so, and big-tide Indo-Pacific flats score best on moderate tides, because huge springs flood and drain the flats fast and dead neaps barely move water. <b>Light</b> (15%) is computed from latitude and date: the hours each day with the sun more than 40° up, which is what makes fish visible. <b>Guide</b> (10%) is the strongest lodge or guide listed there.</li>
    <li><b>Prime windows</b> follow the flat type you pick. The default, oceanside, runs from 2 hours before high tide to 1 hour after, the stretch many guides call the sweet spot on most flats. They're scored only inside good sight-fishing light (2½ hours after sunrise to 2 hours before sunset), because sunshine is often the biggest limiter on permit.</li>
    <li><b>Moons:</b> new and full moons bring the biggest tides. In the Keys, permit gather on reefs and wrecks to spawn on the spring full moons (March to June). Western Dry Rocks is closed to all fishing April 1 to July 31.</li>
+   <li><b>What goes into this score</b>, under each day's verdict, lists the parts of that day's score and shows the day hour by hour: tide height, whether it's rising or falling and how fast (feet per hour), forecast wind and cloud, plus water temperature and the moon. Wind is for the destination as a whole; the Tide Book never names a flat.</li>
+   <li><b>Seasonal chart</b> in each destination guide shows, month by month, the Tide Book's permit season rating, spawning where it's well documented (so far the Florida Keys), last year's average water temperature and wind at the destination's map point (Open-Meteo sea-surface model and ERA5 reanalysis, approximate), and the seasonal weather to watch.</li>
    <li><b>Sun and wind compass</b> works out the sun's bearing and height for each daylight hour from the date and the destination's position, then picks the direction, of eight, that keeps the sun behind you and the forecast wind on your non-casting side. As the sun climbs, glare fades and its direction counts for less. Wind comes from the hourly forecast where there is one, otherwise the day's average.</li>
  <li><b>Guide favourites</b> on the top three flies come from The Mission's High Fives interviews, where guides list their must-have saltwater flies. Where several guides who work a destination name the same permit fly, it moves into that destination's three.</li>
  <li><b>Casting drills</b> call random shots in your phone's own voice (no account, works offline): clock position, distance, the fish's direction and a lead. Levels set the window to get the fly down: 9 seconds on Easy, 6.5 on Standard, 5 on Tournament, where fish also change direction mid-cast. Results stay on this phone. "Work my weak spots" deals more shots to the positions and distances where your hit rate is lowest.</li>
@@ -1349,6 +1386,30 @@ function drawChart(){const dest=D(),md=scoreFor(dest,S.y,S.m,S.d),W=svg.clientWi
  svg.innerHTML=g;}
 const ro=new ResizeObserver(drawChart);ro.observe(svg);
 
+// ---------- v75: what goes into the day score ----------
+function ingrHTML(dest,md,Lv){const tz=dest.tz,c=Lv.c,wa=Lv.wa,wb=Lv.wb,f=FC[dest.id],st=dest.st?ST[dest.st]:null,rows=[];
+ const tcl=TC[dest.id]||"micro";rows.push(["Tides and moon",`${Lv.T}/100`,dest.st?"Prime tide windows inside good sight-fishing light, plus the right tide height for the flat type you picked.":tcl==="macro"?"No tide times for this coast. Tides here are big, so middling tides score best: the biggest springs flood and drain the flats fast.":tcl==="meso"?"No tide times for this coast. Scored on the moon: stronger spring tides score higher.":"No tide times for this coast. Tides here are small, so the moon counts for less."]);
+ rows.push(["Sky and wind",c?`${c.score}/100`:"Not yet",c?`Cloud and wind averaged over ${c.hours} daylight hour${c.hours===1?"":"s"}${dest.st?" in the prime windows":""}. Light wind and sun score best.`:fcNote(dest,md)]);
+ rows.push(["Water",wa?`${wa.f.toFixed(1)}°F`:"No reading",wa&&wb?`${wb.lab}${wa.trend!=null&&wa.trend<=-3?`, and down ${(-wa.trend).toFixed(1)}°F in 24 hours`:""}${c&&Lv.wf<1?`, score × ${Lv.wf.toFixed(2)}`:""}. Source: ${wa.src}.`:"Water temperature counts once a gauge or the sea model reaches this day."]);
+ const wx=Lv.wx;rows.push(["Fronts and wind",wx&&wx.front?"Cold front":wx&&wx.post?"Day after a front":wx&&wx.wind?"High wind":wx?"None":"Not yet",wx?(wx.front?"Score × 0.7.":wx.post?"Score × 0.82.":wx.wind&&!c?"Score × 0.8.":"No change."):"Checked against the 16-day forecast once it reaches this day."]);
+ if(Lv.my)rows.push(["Your log",`× ${Lv.my.f.toFixed(2)}`,"From the days you logged here."]);
+ rows.push(["Moon",`${Math.round(md.ill*100)}% lit`,`${moonName(md.elong)}, ${Math.round(md.spring*100)}% of spring tide strength. Tides run biggest at new and full moon.`]);
+ const how=c?"Day score: 55% tides and moon, 45% sky and wind, then the water, front and wind adjustments below.":dest.st?"Until the forecast reaches this day, the score is tides and moon alone.":"Until the forecast reaches this day, the score is the moon's spring–neap strength alone.";
+ // hour by hour, sunrise to sunset
+ const h0=Math.ceil(md.sun.rise/36e5)*36e5,h1=md.sun.set,hrs=[],th=t=>tideAt(st,t);
+ const inPrime=t=>dest.st&&md.windows&&md.windows.some(w=>t>=w.s&&t<w.e)&&t>=md.lS&&t<=md.lE;
+ for(let t=h0;t<=h1;t+=36e5){const r={t,lit:t>=md.lS&&t<=md.lE,pw:inPrime(t)};
+  if(st){const v=th(t),rate=th(t+18e5)-th(t-18e5),ex=(md.ex||[]).find(x=>Math.abs(x.t-t)<=45*6e4);r.v=v;r.rate=rate;
+   r.stage=ex?(ex.type==="H"?"High, slack":"Low, slack"):rate>0?"Rising":"Falling";}
+  const i=f?hourIdx(f,t):-1;if(i>=0){r.ws=f.ws[i];r.wd=f.wd[i];r.wg=f.wg[i];r.cc=f.cc[i];r.pp=(f.pp||[])[i];}
+  hrs.push(r);}
+ const anyW=hrs.some(r=>r.ws!=null),anyT=!!st;
+ const tbl=`<div class="hrs"><table><thead><tr><th>Hour</th>${anyT?"<th>Tide</th><th>Stage</th><th>Change</th>":""}<th>Wind</th><th>Cloud</th></tr></thead><tbody>${hrs.map(r=>`<tr class="${r.pw?"pw":""}${r.lit?"":" dk"}"><td>${esc(fmtT(r.t,tz))}</td>${anyT?`<td>${r.v.toFixed(1)} ft</td><td>${r.stage}</td><td>${r.rate>=0?"+":"−"}${Math.abs(r.rate).toFixed(2)} ft/h</td>`:""}<td>${r.ws!=null?`${Math.round(r.ws)} kt ${esc(compass(r.wd))}${r.wg!=null&&r.wg>r.ws+8?`, gusts ${Math.round(r.wg)}`:""}`:"–"}</td><td>${r.cc!=null?`${Math.round(r.cc)}%${r.pp>=50?`, ${Math.round(r.pp)}% rain`:""}`:"–"}</td></tr>`).join("")}</tbody></table></div>`;
+ const notes=[anyT?`Tide heights are computed from ${st.name}${st.approx?", approximately":""}. Change is how fast the water is moving, in feet per hour.`:"No tide gauge close enough to this coast, so there are no hourly tide heights. Ask your guide which stage of tide each flat fishes best.",
+  dest.st?"Shaded hours are the prime tide window in good sight-fishing light; greyed hours are outside that light.":"Greyed hours are outside good sight-fishing light (2½ hours after sunrise to 2 hours before sunset).",
+  anyW?"Wind and cloud are from the hourly forecast (Open-Meteo). Wind direction is where it blows from, for the destination as a whole.":"Hourly wind and cloud fill in once the 16-day forecast reaches this day."];
+ return`<details class="ingr" id="ingr"${INGR_OPEN?" open":""}><summary>What goes into this score</summary><div class="ib"><p class="ibn" style="margin-top:0">${esc(how)}</p><table class="parts"><tbody>${rows.map(([a,b,x])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr><tr class="d"><td colspan="2">${esc(x)}</td></tr>`).join("")}</tbody></table><h4>Hour by hour, sunrise to sunset</h4>${tbl}${notes.map(n=>`<p class="ibn">${esc(n)}</p>`).join("")}</div></details>`;}
+let INGR_OPEN=false;
 // ---------- render ----------
 function render(){const dest=D();save();PTBC.dest(dest.id);$("dest").value=dest.id;$("day").value=iso();syncWeekSel();$("flat").value=flatOf(dest);
  const md=scoreFor(dest,S.y,S.m,S.d),tz=dest.tz,dark=isDark(),flag=spawnFlag(dest,md,S.m),ft=flatOf(dest),Lv=liveDay(dest,md),c=Lv.c,wa=Lv.wa,wb=Lv.wb,rf=rulesFlag(dest,md);
@@ -1368,7 +1429,7 @@ function render(){const dest=D();save();PTBC.dest(dest.id);$("dest").value=dest.
  const flags=[rf,(Lv.wx&&Lv.wx.front)||(c&&c.front)?"Cold front in the forecast: the wind swings around and the air cools. Expect wind now, then clearing skies and cooling water behind it.":Lv.wx&&Lv.wx.post?"The day after a front: bright, cool and often breezy. Permit can be slow to come back up on the flats, so fish the warmest part of the day.":Lv.wx&&Lv.wx.pre?"The day before a front: permit often feed hard ahead of the change. A good day to be out.":"",wa&&wa.trend!=null&&wa.trend<=-3?`Water dropping fast: down ${(-wa.trend).toFixed(1)}°F in 24 hours, often the sign of a front.`:"",flag,myLine(Lv),(pk=>pk?`Fly for today: ${pk.f[0]}, ${pk.f[1]}. ${pk.why[0].toUpperCase()+pk.why.slice(1)}.`:"")((window.__lastC=c||null,flyPick(dest,c))),dest.adv].filter(Boolean).map(t=>`<div class="flag">${esc(t)}</div>`).join("");
  $("verdict").innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><div class="num" style="font-size:22px;font-weight:600">${word}</div><div class="score">${big}<small class="nw">${unit}</small></div></div>${moonSVG(md.elong,64,dark)}</div>${brk}
  <dl class="kv"><dt>Moon</dt><dd>${phaseName}, ${Math.round(md.ill*100)}% lit</dd><dt>Sunrise</dt><dd class="nw">${fmtT(md.sun.rise,tz)}</dd><dt>Sunset</dt><dd class="nw">${fmtT(md.sun.set,tz)}</dd>${dest.st?`<dt>Tide range</dt><dd>${md.range.toFixed(2)} ft</dd><dt>Prime in good light</dt><dd>${wins.length?wins.map(w=>`<span class="nw">${esc(w)}</span>`).join(", "):"none"}</dd>`:`<dt>Tidal range</dt><dd>${TRTX[TRNG[dest.id]||"s"]}</dd>`}<dt>Season here</dt><dd>${["Off","Slow","Fair","Good","Peak"][Math.round(dest.season[S.m]/3*4)]} for ${dfmt(md.a+12*36e5,tz,{month:"long"})}</dd><dt>Non-fishing spouse</dt><dd><span class="stars" aria-label="${nfOf(dest.id)[0]} out of 5">${stars(nfOf(dest.id)[0])}</span> <span class="nfk">${esc(nfOf(dest.id)[1])}</span></dd></dl>
- ${cond}${flags}<p class="note"><b>${esc(dest.sp)}.</b> ${esc(dest.note)}</p>`;
+ ${cond}${ingrHTML(dest,md,Lv)}${flags}<p class="note"><b>${esc(dest.sp)}.</b> ${esc(dest.note)}</p>`;
  drawChart();renderCal();renderRank();renderCards();renderPlan();renderSarg();renderReports();if(typeof renderMags==="function")renderMags();renderWarn();if(typeof renderCompass==="function")renderCompass();renderFlies();renderCost();renderEat();renderBest1();renderRules();
  if($("logsec").contains(document.activeElement)&&lastId)$("logins").innerHTML=insightsHTML();else renderLog();
  fcStatus();scheduleLive();renderGuide();}
@@ -2282,6 +2343,7 @@ document.addEventListener("keydown",e=>{if(e.target.matches("input,select"))retu
 new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 $("flat").innerHTML=FT_ORDER.map(k=>`<option value="${k}">${esc(FLATS[k].n)}</option>`).join("");
 $("flat").addEventListener("change",e=>{S.flats=S.flats||{};S.flats[S.dest]=e.target.value;render();});
+$("verdict").addEventListener("toggle",e=>{if(e.target&&e.target.id==="ingr")INGR_OPEN=e.target.open;},true);
 $("verdict").addEventListener("click",e=>{const b=e.target.closest(".sugg[data-ft]");if(!b)return;S.flats=S.flats||{};S.flats[S.dest]=b.dataset.ft;render();});
 $("fcstat").addEventListener("click",e=>{if(e.target.closest("#fcref"))refreshLive(true);});
 window.addEventListener("online",()=>refreshLive(true));window.addEventListener("offline",()=>{fcStatus();});
@@ -2627,6 +2689,44 @@ function gDays(dest,w){const tz=dest.tz,days=[];
 function gLodge(l){const dots=n=>Array.from({length:5},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("");
  return`<article class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><h3>${l.star?'<span class="star" title="Starred">★</span> ':""}${nl(l.n,l.u)}</h3><span class="tag">${esc(l.type)}</span></div>${(r=>r?`<p class="repl"><a href="${esc(r.u)}" target="_blank" rel="noopener">New report · ${esc(repDay(r))} ↗</a></p>`:"")(repForLodge(l.n))}${l.ln?`<p class="ln">${esc(l.ln)}</p>`:""}${l.rec?`<p class="ln rec">${esc(l.rec)}</p>`:""}<p>${esc(l.k)}</p>${l.e?`<p class="mail"><a href="mailto:${esc(l.e)}">✉ ${esc(l.e)}</a></p>`:""}${l.ph?`<p class="mail"><a href="tel:${esc(l.ph.replace(/[^0-9+]/g,""))}">☎ ${esc(l.ph)}</a></p>`:""}${igA(l.ig)}${chkHTML(l)}<div class="badges">${l.crew?'<span class="b cr">Your crew</span>':""}${l.btt?'<span class="b btt">BTT Conservation Captain</span>':""}${l.g===5?'<span class="b el">Elite guiding</span>':""}${l.rec?'<span class="b ch">Champion</span>':""}${l.h===5?'<span class="b hp">Five-star stay</span>':""}${l.ln?'<span class="b lv">The Angling Company</span>':""}${l.ref?'<span class="b ref">Referral link</span>':""}</div><div class="dots"><span>Guiding ${dots(l.g)}</span>${l.h?`<span>Hospitality ${dots(l.h)}</span>`:""}</div></article>`;}
 function gSelHTML(){return REGIONS.map(r=>`<optgroup label="${esc(r)}">${DEST.filter(d=>d.region===r).map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join("")}</optgroup>`).join("");}
+// ---------- v75: seasonal chart (permit season, spawning, water, wind, weather) ----------
+// Water and wind are last year's monthly averages at the destination's map point: Open-Meteo's sea-surface model and ERA5 reanalysis.
+const CLIM=LS("permitTB.clim")||{},CLIMJOB={},CLIMFAIL={};
+const OMA=SITE.omKey?"https://customer-archive-api.open-meteo.com/v1/archive":"https://archive-api.open-meteo.com/v1/archive";
+function climSpan(){const n=new Date(),e=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),0)),s=new Date(Date.UTC(e.getUTCFullYear(),e.getUTCMonth()-11,1));return[s.toISOString().slice(0,10),e.toISOString().slice(0,10)];}
+function climMonths(time,vals,fn){const a=Array.from({length:12},()=>[]);time.forEach((t,k)=>{const v=vals[k];if(v==null||!isFinite(v))return;a[new Date(t*1000).getUTCMonth()].push(k);});return a.map(ks=>ks.length>=24*7?fn(ks):null);}
+async function loadClim(dest){if(HOSTED||!ONLINE())return false;const id=dest.id,[from,to]=climSpan(),c=CLIM[id];
+ if(c&&c.to===to)return false;if(CLIMJOB[id]||(CLIMFAIL[id]&&Date.now()-CLIMFAIL[id]<15*6e4))return false;CLIMJOB[id]=1;
+ const rec={t:Date.now(),from,to,sst:null,ws:null,wd:null};
+ try{try{const j=await getJSON(`${OMM}?latitude=${dest.lat}&longitude=${dest.lon}&hourly=sea_surface_temperature&start_date=${from}&end_date=${to}&timeformat=unixtime&timezone=GMT${OMK}`,30000);
+   const h=j&&j.hourly;if(h&&h.time&&h.sea_surface_temperature){const F=/F/.test(((j.hourly_units||{}).sea_surface_temperature)||""),v=h.sea_surface_temperature;
+    const m=climMonths(h.time,v,ks=>{const x=ks.reduce((a,k)=>a+v[k],0)/ks.length;return Math.round((F?x:x*9/5+32)*10)/10;});if(m.some(x=>x!=null))rec.sst=m;}}catch(e){}
+  try{const j=await getJSON(`${OMA}?latitude=${dest.lat}&longitude=${dest.lon}&hourly=wind_speed_10m,wind_direction_10m&wind_speed_unit=kn&start_date=${from}&end_date=${to}&timeformat=unixtime&timezone=GMT${OMK}`,30000);
+   const h=j&&j.hourly;if(h&&h.time&&h.wind_speed_10m){const ws=h.wind_speed_10m,wd=h.wind_direction_10m||[];
+    const a=climMonths(h.time,ws,ks=>Math.round(ks.reduce((s,k)=>s+ws[k],0)/ks.length)),b=climMonths(h.time,ws,ks=>{const d=meanDir(ks.map(k=>wd[k]));return d==null?null:Math.round(d);});
+    if(a.some(x=>x!=null)){rec.ws=a;rec.wd=b;}}}catch(e){}}
+ finally{delete CLIMJOB[id];}
+ if(!rec.sst&&!rec.ws){CLIMFAIL[id]=Date.now();return false;}
+ CLIM[id]=rec;Object.keys(CLIM).sort((x,y)=>CLIM[y].t-CLIM[x].t).slice(12).forEach(k=>delete CLIM[k]);LS("permitTB.clim",CLIM);return true;}
+function seasHTML(dest,G){const id=dest.id,nowM=new Date().getMonth(),c=CLIM[id],[from,to]=climSpan(),cur=c;
+ const mo=d=>new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",year:"numeric",timeZone:"UTC"});
+ const hd=`<tr><th></th>${MS3.map((m,i)=>`<th class="${i===nowM?"now":""}">${m}</th>`).join("")}</tr>`,nw=i=>i===nowM?" now":"";
+ const sea=`<tr><th>Permit season</th>${dest.season.map((v,i)=>{const w=gSeasW(v);return`<td class="s${Math.round(v/3*4)}${nw(i)}" title="${esc(MN[i]+": "+w)}">${esc(w)}</td>`;}).join("")}</tr>`;
+ const SP=[0,0,2,2,1,1,0,0,0,0,0,0];
+ const spawn=dest.keys?`<tr><th>Spawning</th>${SP.map((v,i)=>`<td class="${v?"sp"+v:""}${nw(i)}">${v?"Full moons":"–"}</td>`).join("")}</tr>`:`<tr><th>Spawning</th><td class="span" colspan="12">Not charted here. Ask your guide when fish gather to spawn.</td></tr>`;
+ const wait=HOSTED?"Loads in the phone app.":!ONLINE()?"Loads when you're online.":CLIMJOB[id]?"Loading last year's readings…":CLIMFAIL[id]?"Didn't load this time. It tries again in a few minutes.":"Loading last year's readings…";
+ const wtr=cur&&cur.sst?`<tr><th>Water, °F</th>${cur.sst.map((v,i)=>{const b=waterBand(v);return`<td class="${nw(i)}"${b?` title="${esc(b.lab)}"`:""}>${v!=null?Math.round(v):"–"}</td>`;}).join("")}</tr>`:`<tr><th>Water, °F</th><td class="span" colspan="12">${esc(cur?"No sea-surface readings for this spot.":wait)}</td></tr>`;
+ const wnd=cur&&cur.ws?`<tr><th>Wind, kt</th>${cur.ws.map((v,i)=>`<td class="${nw(i)}">${v!=null?`${v} ${esc(compass(cur.wd[i]))}`:"–"}</td>`).join("")}</tr>`:`<tr><th>Wind, kt</th><td class="span" colspan="12">${esc(cur?"No wind readings for this spot.":wait)}</td></tr>`;
+ const labs=Array.from({length:12},(_,i)=>{const m=G.M.find(x=>x.i===i);return m&&m.lab?m.lab[0].toUpperCase()+m.lab.slice(1):"Settled";});
+ const wx=`<tr><th>Weather to watch</th>${labs.map((l,i)=>`<td class="wx${nw(i)}">${esc(l)}</td>`).join("")}</tr>`;
+ const span=cur?`${mo(cur.from)} to ${mo(cur.to)}`:`${mo(from)} to ${mo(to)}`;
+ const notes=[`<b>Permit season</b> is the Tide Book's own monthly rating for ${esc(dest.name)}, the same one the scores use.`,
+  dest.keys?`<b>Spawning:</b> many Keys permit move to reefs and wrecks to spawn around the full moons from March to June, and the March and April moons draw the most fish. Western Dry Rocks is closed to all fishing April 1 to July 31.`:`<b>Spawning</b> is charted only where it's well documented, which so far is the Florida Keys.`,
+  `<b>Water and wind</b> are approximate: monthly averages for one year, ${esc(span)}, at the destination's map point, from Open-Meteo's offshore sea-surface model and ERA5 weather reanalysis. One year can run warm or cold, and flats swing warmer on calm sunny days and colder after fronts. Wind is the average speed and the average direction it blows from.`,
+  `<b>Weather to watch</b> is the Tide Book's seasonal weather model: cold fronts, trade winds, and hurricane, wet and monsoon seasons.`];
+ return`<h4 class="tc-h gd-h4">Seasonal chart</h4><div class="sch" role="region" aria-label="Seasonal chart" tabindex="0"><table><thead>${hd}</thead><tbody>${sea}${spawn}${wtr}${wnd}${wx}</tbody></table></div><ul class="schn">${notes.map(n=>`<li>${n}</li>`).join("")}</ul>`;}
+function gSchLoad(dest){const show=()=>{const el=$("gsch"),G=GD.cache[dest.id];if(el&&G&&GD.open&&GD.id===dest.id)el.innerHTML=seasHTML(dest,G);};
+ loadClim(dest).then(ok=>{if(ok||CLIMFAIL[dest.id])show();}).catch(()=>{});if(CLIMJOB[dest.id])show();}
 function renderGuide(force){const sec=$("destsec");if(!sec||!GD||!GD.open)return;const dest=DEST.find(d=>d.id===GD.id);if(!dest)return;
  const key=gKey(dest),G=GD.cache[dest.id];
  if(!G||G.key!==key){if(!GD.job||GD.job.key!==key){if(GD.shown!==dest.id)gLoading(dest);gCompute(dest,key,()=>renderGuide(true));}return;}
@@ -2677,7 +2777,7 @@ function renderGuide(force){const sec=$("destsec");if(!sec||!GD||!GD.open)return
   <h3 class="sub">Top 5 weeks</h3><p class="note">The five best weeks in the next 12 months. Tap one to see it day by day.</p>
   <ol class="gd-top">${G.top.map(w=>`<li><button type="button" data-gwk="${w.k}"><span class="rk">${w.rank}</span><span><span class="dt">${esc(gRange(w.t))}, ${yr(w)}</span><span class="wy">${esc(w.why)}</span></span><span class="sc">${w.s}</span></button></li>`).join("")}</ol>
  </div>
- <div class="gd-sec" id="g-months"><h3 class="sub">Month by month</h3><p class="note">Each month is the average of its weekly scores: season (30%), typical weather (20%), tides and moon (25%), hours of high sun (15%) and the best guide here (10%)${S.spouse?", with your non-fishing spouse counted":""}. Sun times are for the 15th. Tap a month for its weeks.</p><div class="gm12">${months}</div>${z.m.some(v=>v>=2)?`<p class="note gsz"><b>Sargassum:</b> ${esc(z.k)}</p>`:""}</div>
+ <div class="gd-sec" id="g-months"><h3 class="sub">Month by month</h3><p class="note">Each month is the average of its weekly scores: season (30%), typical weather (20%), tides and moon (25%), hours of high sun (15%) and the best guide here (10%)${S.spouse?", with your non-fishing spouse counted":""}. Sun times are for the 15th. Tap a month for its weeks.</p><div class="gm12">${months}</div>${z.m.some(v=>v>=2)?`<p class="note gsz"><b>Sargassum:</b> ${esc(z.k)}</p>`:""}<div id="gsch">${seasHTML(dest,G)}</div></div>
  <div class="gd-sec" id="g-weeks"><h3 class="sub">Week by week</h3><p class="note">Every week from this one through the next 12 months. Darker is better; orange marks the top 5. Tap a week for its tides, moon and sun day by day.${G.W.some(w=>w.r.liveN)?" Weeks marked Live use the 16-day forecast.":""}</p>
   <div class="gyr" role="group" aria-label="Week scores for the next 12 months">${strip}</div><div class="gyrl" aria-hidden="true">${lab}</div>
   ${weeks}</div>
@@ -2698,7 +2798,7 @@ function renderGuide(force){const sec=$("destsec");if(!sec||!GD||!GD.open)return
  <div class="gd-sec" id="g-cost"><h3 class="sub">What a trip costs</h3><div class="costbox">${cr?`<p class="costwho">${esc(co.who||"")}${co.asOf?` · rates from ${esc(co.asOf)}`:""}${co.src?` · ${link(co.src,"source")}`:""}</p><table class="costtbl">${cr.lines.map(([t,a,b])=>`<tr><td>${esc(t)}</td><td>${a==null?"":money(a,cr.cur)+(b!=null&&b>a?"–"+Math.round(b).toLocaleString("en-US"):"")}</td></tr>`).join("")}<tr class="tot"><td>Per angler, before airfare${co.b==="day"?" and lodging":""}</td><td>${money(cr.lo,cr.cur)}${cr.hi>cr.lo?"–"+Math.round(cr.hi).toLocaleString("en-US"):""}</td></tr></table>${co.note?`<p class="note" style="margin-top:8px">${esc(co.note)}</p>`:""}`:`<p><b>No published rates.</b> Ask ${esc(co.who||"the guides")} for a quote.</p>`}${co.fly?`<p class="note" style="margin-top:6px">Fly into ${esc(co.fly)}.</p>`:""}</div><div class="tc-act"><button type="button" data-gcost="1">Add airfare and compare</button></div></div>
  <div class="gd-sec" id="g-rules"><h3 class="sub">Rules and release</h3><ul class="tc-list">${rules.map(([t,b,u])=>`<li><b>${link(u,t)}</b><div>${esc(b)}</div></li>`).join("")}</ul>
   <h4 class="tc-h gd-h4">Sargassum by month</h4><div class="sm12">${z.m.map((v,i)=>`<div class="smo sl${v}${i===nowM?" now":""}" title="${esc(MN[i]+": "+SARG_LV[v])}"><b>${MS3[i]}</b>${v>=3?CRAB:`<span aria-hidden="true">${"●".repeat(v)||"–"}</span>`}<span>${SARG_LV[v]}</span></div>`).join("")}</div><p class="sznote"><b>${esc(z.n)}.</b> ${esc(z.k)}</p></div>
- <div class="tc-act gd-end"><button type="button" class="pri" data-gopen="1">Open ${esc(dest.name.split(" (")[0].split(",")[0])} in the tide book</button><button type="button" data-gj="best">Back to the top of the guide</button><button type="button" data-gclose="1">Close the guide</button></div>`;}
+ <div class="tc-act gd-end"><button type="button" class="pri" data-gopen="1">Open ${esc(dest.name.split(" (")[0].split(",")[0])} in the tide book</button><button type="button" data-gj="best">Back to the top of the guide</button><button type="button" data-gclose="1">Close the guide</button></div>`;gSchLoad(dest);}
 function gFill(d){const box=d.querySelector(".gwd");if(!box||box.dataset.done)return;const dest=DEST.find(x=>x.id===GD.id),G=dest&&GD.cache[dest.id];if(!G)return;
  const w=G.W[+d.dataset.k];if(!w)return;box.innerHTML=gDays(dest,w);box.dataset.done="1";}
 function openGuide(id,o){o=o||{};const dest=DEST.find(d=>d.id===id);const sec=$("destsec");if(!dest||!sec)return;
@@ -2742,7 +2842,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=74;
+ const PTB_BUILD=75;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
