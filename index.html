@@ -307,12 +307,13 @@ details.rhow{margin:6px 0 12px}details.rhow summary{cursor:pointer;font-weight:6
 .mission h2{color:#fff;font-size:clamp(30px,4.2vw,50px);line-height:1.04;max-width:22ch;margin:0 0 14px}
 .mission p{font-size:17px;line-height:1.55;max-width:68ch;margin:0 0 10px;color:#e3d9c6}
 .mission .em{color:#fff;font-weight:600}
-.mission .mquote{margin:clamp(16px,2.4vw,26px) 0 0;padding:clamp(14px,2vw,20px) clamp(16px,2.4vw,24px);border-left:4px solid #f07a5e;background:rgba(255,255,255,.04);border-radius:0 14px 14px 0}
-.mission .mquote blockquote{margin:0}
-.mission .mquote blockquote p{font-size:clamp(16px,1.6vw,19px);line-height:1.55;font-style:italic;color:#f3ead8;max-width:72ch;margin:0}
-.mission .mquote figcaption{margin-top:10px;font-weight:700;font-size:14px;color:#f07a5e}
-.mission .mquote .mqh{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f07a5e}
-.mission .mquote .mqt{display:block;margin-top:3px;font-weight:500;font-style:italic;font-size:13px;color:#cfc4ae}
+.mquote{margin:0;padding:clamp(14px,2vw,20px) clamp(16px,2.4vw,24px);border-left:4px solid #f07a5e;background:rgba(255,255,255,.04);border-radius:0 14px 14px 0}
+.quoteband .mquote{max-width:1240px;margin:0 auto;background:#0e0f10;color:#e9e0cf;box-shadow:0 22px 54px -24px rgba(0,0,0,.6)}
+.mquote blockquote{margin:0}
+.mquote blockquote p{font-size:clamp(16px,1.6vw,19px);line-height:1.55;font-style:italic;color:#f3ead8;max-width:72ch;margin:0}
+.mquote figcaption{margin-top:10px;font-weight:700;font-size:14px;color:#f07a5e}
+.mquote .mqh{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#f07a5e}
+.mquote .mqt{display:block;margin-top:3px;font-weight:500;font-style:italic;font-size:13px;color:#cfc4ae}
 .mtri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 16px}
 .mtri div{border:1px solid rgba(233,224,207,.16);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.4;color:#d9cfbb;background:rgba(255,255,255,.035)}
 .mtri b{display:block;font-family:"Barlow Condensed",Barlow,sans-serif;font-size:23px;color:#fff;margin-bottom:2px}
@@ -678,7 +679,6 @@ body>nav.quick{order:3}
    </div>
    <img class="mmark" src="images/mark.webp" width="300" height="198" alt="" width="300" height="198">
   </div>
-  <figure class="mquote"><h3 class="mqh">Also worth considering</h3><blockquote><p>&#8220;All this data mostly gives you new ways to confuse yourself and overthink it. I&#8217;ve watched people chase weather apps, move their trip days before they leave, and miss the better weather. Sure, try to plan around good conditions, but go when you can, fish your dick off and make the most of it. Wind can push the tides as much as the moon does. There are always fish, they&#8217;re always swimming, and they&#8217;re there to eat. My best four days ever were two before and two after a full moon, the days plenty of old hands tell you to skip. Go, take what you get, enjoy it, and don&#8217;t forget the dick thing.&#8221;</p></blockquote><figcaption>&#8212; Alex Beck<span class="mqt">Permit whisperer, filmmaker, fishy dude, philosopher angler</span></figcaption></figure>
  </section>
 </div>
 <section class="band" id="destsec" hidden aria-label="Destination guide">
@@ -1040,6 +1040,12 @@ body>nav.quick{order:3}
   </ul>
   <h3 style="margin-top:18px">Sources</h3>
   <ul class="src" id="src"></ul>
+ </div>
+</section>
+
+<section class="band quoteband" aria-label="Also worth considering">
+ <div class="wrap">
+  <figure class="mquote"><h3 class="mqh">Also worth considering</h3><blockquote><p>&#8220;All this data mostly gives you new ways to confuse yourself and overthink it. I&#8217;ve watched people chase weather apps, move their trip days before they leave, and miss the better weather. Sure, try to plan around good conditions, but go when you can, fish your dick off and make the most of it. Wind can push the tides as much as the moon does. There are always fish, they&#8217;re always swimming, and they&#8217;re there to eat. My best four days ever were two before and two after a full moon, the days plenty of old hands tell you to skip. Go, take what you get, enjoy it, and don&#8217;t forget the dick thing.&#8221;</p></blockquote><figcaption>&#8212; Alex Beck<span class="mqt">Permit whisperer, filmmaker, fishy dude, philosopher angler</span></figcaption></figure>
  </div>
 </section>
 
@@ -2734,7 +2740,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=68;
+ const PTB_BUILD=69;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
