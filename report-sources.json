@@ -35,7 +35,7 @@
    "d": "sey",
    "site": "https://bluesafariflyfishing.com/seychelles/alphonse-island/",
    "reports": "https://bluesafariflyfishing.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Alphonse Fishing Co. is now Blue Safari Fly Fishing. The /our-journal/ index refuses automated checks; /blog/ lists the same reports with links. Blue Safari's site still links Instagram @alphonsefishingco, which Instagram reported unavailable on Dec 8 after the rename; no new handle found yet, so the Instagram link is off until it's confirmed.",
    "ig": "alphonsefishingco",
    "igChecked": "2026-12-08"
@@ -45,7 +45,7 @@
    "d": "amb",
    "site": "https://www.elpescador.com/",
    "reports": "https://www.elpescador.com/fishing/fishing-reports/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Weekly reports, Sunday to Sunday.",
    "ig": "elpescadorbelize",
    "igChecked": "2026-12-08"
@@ -55,7 +55,7 @@
    "d": "amb",
    "site": "https://lowtidelodge.com/",
    "reports": "https://lowtidelodge.com/journal/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Journal is mostly travel tips so far; watch for fishing posts.",
    "ig": "lowtidelodge",
    "igChecked": "2026-12-08"
@@ -115,7 +115,7 @@
    "d": "pa",
    "site": "https://www.bluehorizonbelize.com/",
    "reports": "https://bluehorizonbelize.com/blog",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog posts are rare (last seen Sept 2024).",
    "ig": "bluehorizonfly",
    "igChecked": "2026-12-08"
@@ -134,7 +134,7 @@
    "d": "sey",
    "site": "https://bluesafariflyfishing.com/seychelles/farquhar-atoll/",
    "reports": "https://bluesafariflyfishing.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Run by Blue Safari Fly Fishing (formerly Alphonse Fishing Co.). Reports are on Blue Safari's /blog/ listing. Blue Safari's site still links Instagram @alphonsefishingco, which Instagram reported unavailable on Dec 8 after the rename; no new handle found yet, so the Instagram link is off until it's confirmed.",
    "ig": "alphonsefishingco",
    "igChecked": "2026-12-08"
@@ -144,7 +144,7 @@
    "d": "stb",
    "site": "https://www.flycastaway.com/",
    "reports": "https://www.flycastaway.com/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Weekly St Brandon's blogs are linked from the homepage.",
    "ig": "flycastaway",
    "igChecked": "2026-12-10"
@@ -212,7 +212,7 @@
    "d": "gua",
    "site": "https://www.flyfishguanaja.com/",
    "reports": "https://www.flyfishguanaja.com/stories",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Stories page has no dates.",
    "ig": "flyfishguanaja",
    "igChecked": "2026-12-10"
@@ -222,7 +222,7 @@
    "d": "far",
    "site": "https://www.flyfishguanaja.com/faraway-cayes-lodge",
    "reports": "https://www.flyfishguanaja.com/stories",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Shares Fly Fish Guanaja's stories page (camp stories, rarely catch reports).",
    "ig": "flyfishguanaja",
    "igChecked": "2026-12-10"
@@ -252,7 +252,7 @@
    "d": "xc",
    "site": "https://www.costadecocos.com/",
    "reports": "https://costadecocos.com/our-news/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "News page errored Dec 6; retry.",
    "ig": "costadecocos",
    "igChecked": "2026-12-10"
@@ -262,7 +262,7 @@
    "d": "xc",
    "site": "https://www.xcalakonthefly.com/",
    "reports": "https://xcalakonthefly.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog page, no dated posts seen yet.",
    "ig": "xcalakonthefly",
    "igChecked": "2026-12-10"
@@ -292,7 +292,7 @@
    "d": "roq",
    "site": "https://www.wildseaexpedition.com/the-los-roques-archipelago",
    "reports": "https://www.wildseaexpedition.com/en/news",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "News page covers several destinations.",
    "ig": "wild_sea_expedition",
    "igChecked": "2026-12-11"
@@ -302,7 +302,7 @@
    "d": "sau",
    "site": "https://www.wildseaexpedition.com/en/news/saudiarabia-flyfishing",
    "reports": "https://www.wildseaexpedition.com/en/news",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Same news page as Los Roques.",
    "ig": "wild_sea_expedition",
    "igChecked": "2026-12-11"
@@ -332,7 +332,7 @@
    "d": "pa",
    "site": "https://captderminshivers.com/",
    "reports": "https://captderminshivers.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog exists, no recent posts.",
    "ig": "capt.dermin_shivers",
    "igChecked": "2026-12-11"
@@ -371,7 +371,7 @@
    "d": "tob",
    "site": "https://captderminshivers.com/",
    "reports": "https://captderminshivers.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "",
    "ig": "capt.dermin_shivers",
    "igChecked": "2026-12-11"
@@ -401,7 +401,7 @@
    "d": "kw",
    "site": "https://www.stingreacharters.com/",
    "reports": "https://stingreacharters.com/category/fishingreport/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Fishing Report category; last post seen was September. Instagram shows no public posts (likely private).",
    "ig": "captjustinrea",
    "igChecked": "2026-12-11"
@@ -421,7 +421,7 @@
    "d": "kw",
    "site": "https://flywaterfloridakeys.com/",
    "reports": "https://flywaterfloridakeys.com/flywater-journal/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Flywater Journal; no dated posts seen.",
    "ig": "flywater_expeditions",
    "igChecked": "2026-12-12"
@@ -460,7 +460,7 @@
    "d": "kw",
    "site": "https://www.gregpoland.com/",
    "reports": "https://www.gregpoland.com/fishing-reports.html",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Monthly-ish reports; newest May 6, 2026.",
    "ig": "gregpoland",
    "igChecked": "2026-12-12"
@@ -480,7 +480,7 @@
    "site": "https://keywestonfly.com/",
    "reports": "https://keywestonfly.com/fishingreport/",
    "lastChecked": "2026-12-06",
-   "note": "Report page has returned a server error on every check since Dec 6 (last tried Dec 12).",
+   "note": "Report page has returned a server error on every check since Dec 6 (last tried Dec 13).",
    "ig": "none"
   },
   {
@@ -488,7 +488,7 @@
    "d": "kw",
    "site": "https://www.anglingcompany.com/",
    "reports": "https://anglingcompany.com/fishing-reports/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Occasional posts; newest April 3, 2026.",
    "ig": "theanglingcompany",
    "igChecked": "2026-12-12"
@@ -518,7 +518,7 @@
    "d": "bb",
    "site": "http://www.shallowtails.com/",
    "reports": "https://shallowtails.com/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog posts on the homepage are mostly general articles.",
    "ig": "shallow_tails_guide_service",
    "igChecked": "2026-12-12"
@@ -540,7 +540,8 @@
    "reports": "none",
    "lastChecked": "2026-12-04",
    "note": "",
-   "ig": "bairslodge"
+   "ig": "bairslodge",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Mangrove Cay Club",
@@ -548,8 +549,9 @@
    "site": "https://www.mangrovecayclub.com/",
    "reports": "none",
    "lastChecked": "2026-12-04",
-   "note": "",
-   "ig": "mangrovecayclub"
+   "note": "Instagram has had no posts since March 2025.",
+   "ig": "mangrovecayclub",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Joulters Fly Fishing Adventures",
@@ -585,7 +587,8 @@
    "reports": "none",
    "lastChecked": "2026-12-04",
    "note": "",
-   "ig": "abacolodge"
+   "ig": "abacolodge",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "The Delphi Club",
@@ -594,16 +597,18 @@
    "reports": "none",
    "lastChecked": "2026-12-08",
    "note": "delphiclubabaco.com stopped answering (Dec 4–7); using the Yellow Dog page. The reservations email on that domain may bounce. The listing page has no reports (Dec 8).",
-   "ig": "thedelphiclub"
+   "ig": "thedelphiclub",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "No Name Lodge",
    "d": "nnl",
    "site": "https://www.nonameflylodge.com/",
    "reports": "https://www.nonameflylodge.com/blog/",
-   "lastChecked": "2026-12-12",
-   "note": "Blog index, no dated posts seen yet.",
-   "ig": "nonameflylodge"
+   "lastChecked": "2026-12-13",
+   "note": "Blog index, no dated posts seen yet. Dec 1 2026: lodge posted that it is closed for the season.",
+   "ig": "nonameflylodge",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Ocean Breeze Lodge",
@@ -621,7 +626,8 @@
    "reports": "none",
    "lastChecked": "2026-12-05",
    "note": "",
-   "ig": "eastendlodge"
+   "ig": "eastendlodge",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "H2O Bonefishing",
@@ -639,16 +645,18 @@
    "reports": "none",
    "lastChecked": "2026-12-05",
    "note": "",
-   "ig": "sailrockresort"
+   "ig": "sailrockresort",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Talbot's Adventures (Capt. Levardo Talbot)",
    "d": "tci",
    "site": "https://www.talbotsadventures.com/",
    "reports": "https://www.talbotsadventures.com/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog posts show on the homepage; mostly lifestyle (lobster season, restaurants).",
-   "ig": "talbotsadventures"
+   "ig": "talbotsadventures",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Danny's Bonefishing (Danny Vanterpool)",
@@ -657,7 +665,8 @@
    "reports": "none",
    "lastChecked": "2026-12-05",
    "note": "",
-   "ig": "dannys_bonefishing"
+   "ig": "dannys_bonefishing",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Anegada Reef Hotel",
@@ -666,7 +675,8 @@
    "reports": "none",
    "lastChecked": "2026-12-05",
    "note": "",
-   "ig": "anegadareefhotel"
+   "ig": "anegadareefhotel",
+   "igChecked": "2026-12-13"
   },
   {
    "n": "Southern Cross Club",
@@ -709,7 +719,7 @@
    "d": "kw",
    "site": "https://www.bonefishingkeywest.com/",
    "reports": "https://www.bonefishingkeywest.com/reports/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Reports page; newest Oct 14, 2025.",
    "ig": "bonefishingkeywest"
   },
@@ -745,7 +755,7 @@
    "d": "pa",
    "site": "https://www.ranguanacaye.com/",
    "reports": "https://www.ranguanacaye.com/blog",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blog link, no dated posts seen.",
    "ig": "ranguanacaye"
   },
@@ -790,7 +800,7 @@
    "d": "sey",
    "site": "https://bluesafariflyfishing.com/seychelles/providence-atoll/",
    "reports": "https://bluesafariflyfishing.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Blue Safari posts weekly Providence reports on /blog/. Not in the guide directory yet. Blue Safari's site still links Instagram @alphonsefishingco, which Instagram reported unavailable on Dec 8 after the rename; no new handle found yet, so the Instagram link is off until it's confirmed.",
    "ig": "alphonsefishingco",
    "igChecked": "2026-12-08"
@@ -800,7 +810,7 @@
    "d": "asc",
    "site": "https://bluesafariflyfishing.com/mexico/",
    "reports": "https://bluesafariflyfishing.com/blog/",
-   "lastChecked": "2026-12-12",
+   "lastChecked": "2026-12-13",
    "note": "Formerly Grand Slam Lodge; runs fully as Blue Safari Fly Fishing from Feb 1, 2027. No Mexico reports on Blue Safari's blog yet. Blue Safari's site still links Instagram @alphonsefishingco, which Instagram reported unavailable on Dec 8 after the rename; no new handle found yet, so the Instagram link is off until it's confirmed.",
    "ig": "alphonsefishingco",
    "igChecked": "2026-12-08"

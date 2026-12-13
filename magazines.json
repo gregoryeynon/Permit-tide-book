@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-12T17:20:39Z",
+ "updated": "2026-12-13T10:55:24Z",
  "scanned": {
   "tail": [
    25,
@@ -668,7 +668,11 @@
    "t": "Targeting Permit: The Longest Drought",
    "a": "Christiaan Pretorius",
    "s": "A guide's long losing streak with permit, which started after he caught his first on his very first day at Abaco Lodge.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no38/52"
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no38/52",
+   "k": [
+    "Long dry spells are normal even for top guides: after a double on Astove in 2014 the writer went years without landing one, despite plenty of follows, tilts and fly changes.",
+    "The streak finally broke on a swimming-crab pattern that another guide had used that season to land a permit of over 40 lb."
+   ]
   },
   {
    "d": [
@@ -787,8 +791,12 @@
    "y": "2022-09",
    "t": "Seychelles: Tropical Escapism in the Indian Ocean",
    "a": "Rasmus Ovesen",
-   "s": "Seychelles flats feature.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no34-3/36"
+   "s": "A guide to Seychelles flats fishing, from budget island-hopping trips to high-end atoll lodges, and the species each one offers.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no34-3/36",
+   "k": [
+    "Seychelles permit are the smaller, golden Indo-Pacific species, usually a bonus shot alongside bonefish, triggerfish and trevally.",
+    "On the cheaper inner-island trips, fish light rods for bones and the odd permit but keep a rigged 12wt close for a passing GT; the budget operator it names, Getaway Tours, isn't in the app."
+   ]
   },
   {
    "d": [
