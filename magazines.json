@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-13T10:55:24Z",
+ "updated": "2026-12-14T10:55:20Z",
  "scanned": {
   "tail": [
    25,
@@ -734,7 +734,11 @@
    "t": "The 4th Permit",
    "a": "Oliver White and Jako Lucas",
    "s": "Oliver White and Jako Lucas chase Trachinotus africanus, the fourth permit species, in Oman; the trip became an F3T film.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_39_web/66"
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_39_web/66",
+   "k": [
+    "In Oman the African permit tend to hold around rocks and in the swell, while Indo-Pacific permit cruise the white-sand beaches; expect surf fishing from the boat and walking headlands.",
+    "They seem more predatory than other permit, sometimes chasing sardines right onto the beach, so carry baitfish patterns as well as crabs."
+   ]
   },
   {
    "d": [
@@ -747,7 +751,11 @@
    "t": "The Permit Curse",
    "a": "Oliver White",
    "s": "Oliver White's long struggle to land a permit on camera.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_38_issuu/85"
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_38_issuu/66",
+   "k": [
+    "At Abaco the approach that worked was idling the skiff while scanning for permit riding on rays, then killing the engine and poling in; ray-riding fish were the most willing.",
+    "A spooked fish can still eat: the writer's first permit took a long, hurried cast as it started to bolt."
+   ]
   },
   {
    "d": [
