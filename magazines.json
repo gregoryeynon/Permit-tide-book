@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-16T10:54:50Z",
+ "updated": "2026-12-21T11:30:00Z",
  "scanned": {
   "tail": [
    25,
@@ -932,8 +932,13 @@
    "w": "Fall 2021",
    "y": "2021-09",
    "t": "Providence Atoll",
-   "s": "Providence Atoll, where GTs shadow feeding rays the way permit do.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no30-2/86"
+   "s": "A vivid account of fishing Providence, the most remote of the Seychelles GT atolls, where big trevally trail sharks and rays across the flats and familiar species look strangely coloured.",
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no30-2/86",
+   "a": "Francois Botha",
+   "k": [
+    "The trip opened the GT season and met squalls and a shifting north-westerly wind on the reef, so early-season dates can be weather-hit.",
+    "The turtle-grass flats hold huge numbers of triggerfish, and the article stresses casting to the GT following a shark or ray rather than the shark itself."
+   ]
   },
   {
    "d": [
@@ -1010,8 +1015,12 @@
    "w": "Jan/Feb 2021",
    "y": "2021-01",
    "t": "Tour de Cosmo",
-   "s": "Cosmoledo trip feature.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_25_issuu/1"
+   "s": "A two-week group trip to Cosmoledo in late 2020 that produced over 200 GTs in the first week, plus milkfish and an Indo-Pacific permit.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_25_issuu/1",
+   "k": [
+    "Getting there means charter hops via Alphonse to the Astove airstrip, then about an hour by boat to the Cosmoledo eco-camp, weather permitting.",
+    "When the wind rose and spring tides came in on week two, GTs hunted bait along flat edges, channels and drop-offs."
+   ]
   },
   {
    "d": [
