@@ -1,5 +1,5 @@
 // Permit Tide Book offline support. With every upload, bump CACHE here, "v" in version.json and PTB_BUILD in index.html.
-const CACHE = "ptb-84";
+const CACHE = "ptb-85";
 const CORE = [
   "./",
   "./index.html",
@@ -9,18 +9,18 @@ const CORE = [
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-32.png",
-  "./images/angler-wading-under-clouds.webp",
+  "./images/w800/angler-wading-under-clouds.webp",
   "./images/mark.webp",
-  "./images/an-angler-on-a-boat.webp",
-  "./images/an-angler-in-a-skiff.webp",
-  "./images/two-anglers-on-the-bow.webp",
-  "./images/an-angler-grinning-at-a.webp",
-  "./images/a-permit-being-released-in.webp",
-  "./images/a-flats-skiff-tied-to.webp",
-  "./images/angler-and-guide-holding-up.webp",
-  "./images/an-open-box-of-crab.webp",
-  "./images/a-permit-with-a-crab.webp",
-  "./images/fly-reels-lined-up-on.webp"
+  "./images/w800/an-angler-on-a-boat.webp",
+  "./images/w800/an-angler-in-a-skiff.webp",
+  "./images/w800/two-anglers-on-the-bow.webp",
+  "./images/w800/an-angler-grinning-at-a.webp",
+  "./images/w800/a-permit-being-released-in.webp",
+  "./images/w800/a-flats-skiff-tied-to.webp",
+  "./images/w800/angler-and-guide-holding-up.webp",
+  "./images/w800/an-open-box-of-crab.webp",
+  "./images/w800/a-permit-with-a-crab.webp",
+  "./images/w800/fly-reels-lined-up-on.webp"
 ];
 
 self.addEventListener("install", (e) => {
