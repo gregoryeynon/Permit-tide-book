@@ -1398,9 +1398,12 @@ mtApply();
 // v81: units. Everything is stored in °F and feet; with metric on, the page shows °C and metres.
 // Wind stays in knots, the unit on the water everywhere; casting drills stay in feet.
 const U={m:false};try{U.m=localStorage.getItem("permitTB.units")==="m";}catch(e){}
-function uConv(t){if(!U.m||!t||!/°F|ft\b/.test(t))return t;
+function uConv(t){if(!U.m||!t||!/°F|ft\b|° in 24 h/.test(t))return t;
  const dec=a=>(a.split(".")[1]||"").length,fC=a=>{const c=(parseFloat(a)-32)*5/9;return c.toFixed(dec(a)?1:0);},
   fM=a=>{const v=parseFloat(a)*0.3048,d=Math.max(dec(a),v<1?2:v<10?1:0);return v.toFixed(Math.min(2,d));};
+ // v82: a change in temperature converts as a difference (x 5/9), not as a reading.
+ const dC=a=>(parseFloat(a)*5/9).toFixed(1).replace(/\.0$/,"");
+ t=t.replace(/\b(down|up) (\d+(?:\.\d+)?)°F/g,(m,w,a)=>w+" "+dC(a)+"°C").replace(/(\d+(?:\.\d+)?)°F (cooler|warmer)/g,(m,a,w)=>dC(a)+"°C "+w).replace(/([+−-]?)(\d+(?:\.\d+)?)° in 24 h/g,(m,sg,a)=>sg+dC(a)+"°C in 24 h");
  return t.replace(/(\d+(?:\.\d+)?)(\s?(?:–|to)\s?)(\d+(?:\.\d+)?)\s?°F/g,(m,a,mid,b)=>fC(a)+mid+fC(b)+"°C")
   .replace(/(\d+(?:\.\d+)?)\s?°F/g,(m,a)=>fC(a)+"°C").replace(/°F/g,"°C")
   .replace(/(\d+(?:\.\d+)?)(\s?(?:–|to)\s?)(\d+(?:\.\d+)?) ft\b/g,(m,a,mid,b)=>fM(a)+mid+fM(b)+" m")
@@ -1619,7 +1622,8 @@ let REP={items:[]};let repFilter="all";
 const REP_DAYS=45;
 const repDate=x=>{const t=Date.parse(x.date+"T12:00:00Z");return isFinite(t)?t:0;};
 // v68: only reports that actually mention permit are shown
-function repPermit(x){const s=String(x&&x.s||"");if(/permit (?:was |were )?not mentioned|no permit mentioned|no mention of permit/i.test(s))return false;return/permit|palometa|blochii|anak\b|africanus/i.test(s);}
+// v82: "weather permitting" and the Palometa Club name no longer count as permit news
+function repPermit(x){const s=String(x&&x.s||"").replace(/palometa club/ig,"").replace(/weather permit(?:s|ted|ting)?|\bpermitt(?:ed|ing)\b/ig,"");if(/permit (?:was |were )?not mentioned|no permit (?:were |was )?mentioned|no mention of permit/i.test(s))return false;return/\bpermits?\b|\bpalometa\b|blochii|\banak\b|africanus/i.test(s);}
 function repItems(destId,maxDays){const now=Date.now(),lim=(maxDays||REP_DAYS)*864e5;return (REP.items||[]).filter(x=>x&&x.u&&/^https?:/i.test(x.u)&&(!destId||x.d===destId)&&now-repDate(x)<=lim&&repPermit(x)).sort((a,b)=>repDate(b)-repDate(a));}
 const repDay=x=>new Intl.DateTimeFormat("en-US",{timeZone:"UTC",month:"short",day:"numeric"}).format(repDate(x));
 const repSum=t=>{t=String(t||"");return t.length>220?t.slice(0,217)+"…":t;};
@@ -2836,7 +2840,7 @@ function seasHTML(dest,G){const id=dest.id,nowM=new Date().getMonth(),c=CLIM[id]
  const SP=[0,0,2,2,1,1,0,0,0,0,0,0];
  const spawn=dest.keys?`<tr><th>Spawning</th>${SP.map((v,i)=>`<td class="${v?"sp"+v:""}${nw(i)}">${v?"Full moons":"–"}</td>`).join("")}</tr>`:`<tr><th>Spawning</th><td class="span" colspan="12">Not charted here. Ask your guide when fish gather to spawn.</td></tr>`;
  const wait=HOSTED?"Loads in the phone app.":!ONLINE()?"Loads when you're online.":CLIMJOB[id]?"Loading last year's readings…":CLIMFAIL[id]?"Didn't load this time. It tries again in a few minutes.":"Loading last year's readings…";
- const wtr=cur&&cur.sst?`<tr><th>Water, °F</th>${cur.sst.map((v,i)=>{const b=waterBand(v);return`<td class="${nw(i)}"${b?` title="${esc(b.lab)}"`:""}>${v!=null?Math.round(v):"–"}</td>`;}).join("")}</tr>`:`<tr><th>Water, °F</th><td class="span" colspan="12">${esc(cur?"No sea-surface readings for this spot.":wait)}</td></tr>`;
+ const wtr=cur&&cur.sst?`<tr><th>Water, °F</th>${cur.sst.map((v,i)=>{const b=waterBand(v);return`<td class="${nw(i)}"${b?` title="${esc(b.lab)}"`:""}>${v!=null?Math.round(U.m?(v-32)*5/9:v):"–"}</td>`;}).join("")}</tr>`:`<tr><th>Water, °F</th><td class="span" colspan="12">${esc(cur?"No sea-surface readings for this spot.":wait)}</td></tr>`;
  const wnd=cur&&cur.ws?`<tr><th>Wind, kt</th>${cur.ws.map((v,i)=>`<td class="${nw(i)}">${v!=null?`${v} ${esc(compass(cur.wd[i]))}`:"–"}</td>`).join("")}</tr>`:`<tr><th>Wind, kt</th><td class="span" colspan="12">${esc(cur?"No wind readings for this spot.":wait)}</td></tr>`;
  const labs=Array.from({length:12},(_,i)=>{const m=G.M.find(x=>x.i===i);return m&&m.lab?m.lab[0].toUpperCase()+m.lab.slice(1):"Settled";});
  const wx=`<tr><th>Weather to watch</th>${labs.map((l,i)=>`<td class="wx${nw(i)}">${esc(l)}</td>`).join("")}</tr>`;
@@ -2963,7 +2967,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=81;
+ const PTB_BUILD=82;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
