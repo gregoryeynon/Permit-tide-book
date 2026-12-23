@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-21T11:30:00Z",
+ "updated": "2026-12-23T11:20:00Z",
  "scanned": {
   "tail": [
    25,
@@ -1105,7 +1105,11 @@
    "t": "Astove Atoll: Fly Fishing for the Masters of Destruction, Part 1",
    "a": "Rasmus Ovesen",
    "s": "A week of GT fishing at Astove, with bonefish, triggers and permit on the side.",
-   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no25/10"
+   "u": "https://issuu.com/intheloopmagazine/docs/in_the_loop_mag_no25/10",
+   "k": [
+    "Astove's big GTs hunt the coral edges, surf lines and lava cliffs, and lines and even very heavy leaders get broken, so bring spares.",
+    "Between GT sessions, the flats offer excellent bonefish, triggerfish and permit."
+   ]
   },
   {
    "d": [
@@ -1128,8 +1132,12 @@
    "w": "Jan/Feb 2020",
    "y": "2020-01",
    "t": "St Brandon's",
-   "s": "St Brandon's feature.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue19_online/1"
+   "s": "A guide's week at St Brandon's near the end of the season, living on Raphael Island and wading long sand spits after schools of heavy bonefish, with permit as the bonus shot.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue19_online/1",
+   "k": [
+    "Most of the fishing is on foot: plan for long wades along sand spits and edges, following moving schools of big bonefish.",
+    "Keep a crab fly rigged for the permit that turn up while you wade; the trip is based on Raphael Island with the resident guides."
+   ]
   },
   {
    "d": [
@@ -1156,8 +1164,12 @@
    "w": "Sep/Oct 2019",
    "y": "2019-09",
    "t": "Oman",
-   "s": "Sleeping rough on Oman's beaches to cast at permit in the shore break.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_17_issuu/25"
+   "s": "A solo, self-guided April trip camping on Oman's beaches to cast at permit feeding in the shore break, far from the usual idea of a flats trip.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_17_issuu/25",
+   "k": [
+    "The wash of the shore break moves your line and fly and hides the fish, so keep the fly in their feeding zone and track the fish rather than the fly.",
+    "Expect long empty stretches of beach between fish, and wind that can blow over your casting shoulder."
+   ]
   },
   {
    "d": [
@@ -1223,8 +1235,12 @@
    "w": "May/Jun 2019",
    "y": "2019-05",
    "t": "The St Francois Candy Shop",
-   "s": "St François Atoll feature.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_15_web/1"
+   "s": "A trip with Alphonse Fishing Co. to St François mixing big bonefish on the grass flats with GTs, bluefin trevally and offshore billfish on heavy fly gear.",
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_15_web/1",
+   "k": [
+    "Offshore days for sailfish and other blue-water fish use 12–14-weight rods and big tube flies, and can be paired with flats bonefish for a billfish-and-bonefish slam.",
+    "Bonefish to about 28 inches push across the dark grass flats in fast-moving schools, so have the fly in hand before they arrive."
+   ]
   },
   {
    "d": [
