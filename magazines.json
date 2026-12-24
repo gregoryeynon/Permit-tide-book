@@ -1,6 +1,6 @@
 {
  "about": "Magazine features about Permit Tide Book destinations, from The Mission, In the Loop and Tail. d = destination ids ('*' = permit in general); m = magazine; i = issue; w = issue date; y = year-month for sorting; t = article title; a = author; s = one-line summary in our own words; k = takeaways in our own words; u = link. 'scanned' lists issues whose contents have been checked; the daily scheduled task works through the rest.",
- "updated": "2026-12-23T11:20:00Z",
+ "updated": "2026-12-24T11:30:00Z",
  "scanned": {
   "tail": [
    25,
@@ -1338,8 +1338,12 @@
    "y": "2018-06",
    "t": "Cosmoledo, The Land of Giants",
    "a": "Keith Rose-Innes",
-   "s": "Cosmoledo's GTs, milkfish, triggers and finicky Indo-Pacific permit.",
-   "u": "https://issuu.com/intheloopmagazine/docs/itl_no17/6"
+   "s": "Alphonse Fishing Co.'s guide on fishing Cosmoledo from a liveaboard, for GTs, milkfish, triggerfish, big bonefish and the finicky Indo-Pacific permit.",
+   "u": "https://issuu.com/intheloopmagazine/docs/itl_no17/6",
+   "k": [
+    "The trip ran from a liveaboard mothership taking eight anglers; milkfish ate algae-imitating flies once they schooled up to feed.",
+    "For triggerfish and permit, the guides set up on the flats ahead of the incoming tide."
+   ]
   },
   {
    "d": [
@@ -1351,7 +1355,11 @@
    "y": "2018-05",
    "t": "Oman",
    "s": "An early-December permit trip to the beaches of southern Oman, including the stretch Ray Montoya calls the Badlands.",
-   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_9_web/37"
+   "u": "https://issuu.com/themissionflymagazine/docs/the_mission_issue_9_web/37",
+   "k": [
+    "Early December brought plenty of shots, but 30-knot gales shut the surf fishery down for days, so build spare days into a DIY Oman trip.",
+    "Crab patterns fished into the shore break did the work; once the wind settled the writer landed a permit a day."
+   ]
   },
   {
    "d": [
