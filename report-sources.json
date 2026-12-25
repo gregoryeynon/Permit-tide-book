@@ -394,7 +394,7 @@
    "lastChecked": "2026-12-03",
    "note": "Instagram account has had no posts since 2016.",
    "ig": "reefsendlodge_belize",
-   "igChecked": "2026-12-18"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Justin Rea",
@@ -404,7 +404,7 @@
    "lastChecked": "2026-12-24",
    "note": "Fishing Report category; last post seen was September. Instagram shows no public posts (likely private).",
    "ig": "captjustinrea",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Will Benson",
@@ -414,7 +414,7 @@
    "lastChecked": "2026-12-04",
    "note": "worldangling.com stopped answering (Dec 7); Instagram only.",
    "ig": "captwillbenson",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Greg Dini",
@@ -424,7 +424,7 @@
    "lastChecked": "2026-12-24",
    "note": "Flywater Journal; no dated posts seen.",
    "ig": "flywater_expeditions",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Doug Kilpatrick",
@@ -443,7 +443,7 @@
    "lastChecked": "2026-12-04",
    "note": "Newest Instagram posts shown date from 2016.",
    "ig": "keysbackwaters",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Rob Fordyce",
@@ -453,7 +453,7 @@
    "lastChecked": "2026-12-04",
    "note": "",
    "ig": "theseahuntertv",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Greg Poland",
@@ -463,7 +463,7 @@
    "lastChecked": "2026-12-24",
    "note": "Monthly-ish reports; newest May 6, 2026.",
    "ig": "gregpoland",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Nick LaBadie, Tailing Water Expeditions",
@@ -491,7 +491,7 @@
    "lastChecked": "2026-12-24",
    "note": "Occasional posts; newest April 3, 2026.",
    "ig": "theanglingcompany",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Todd Ziels",
@@ -501,7 +501,7 @@
    "lastChecked": "2026-12-04",
    "note": "",
    "ig": "captainziels",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Florida Keys Outfitters (Sandy Moret)",
@@ -511,7 +511,7 @@
    "lastChecked": "2026-12-01",
    "note": "No report page; newsletter only. Recheck monthly.",
    "ig": "floridakeysoutfitters",
-   "igChecked": "2026-12-19"
+   "igChecked": "2026-12-25"
   },
   {
    "n": "Capt. Raul Montoro",
@@ -824,6 +824,15 @@
    "note": "Formerly Grand Slam Lodge; runs fully as Blue Safari Fly Fishing from Feb 1, 2027. No Mexico reports on Blue Safari's blog yet. Blue Safari's site still links Instagram @alphonsefishingco, which Instagram reported unavailable on Dec 8 after the rename; no new handle found yet, so the Instagram link is off until it's confirmed. Dec 16: Instagram said this profile isn't available; recheck next visit. Dec 16 and Dec 22: Instagram profile shows as unavailable.",
    "ig": "alphonsefishingco",
    "igChecked": "2026-12-22"
+  },
+  {
+   "n": "Fly Fishing Oman",
+   "d": "oman",
+   "site": "https://flyfishingoman.com/",
+   "reports": "none",
+   "lastChecked": "2026-12-25",
+   "note": "No report page. The Two of a Kind Club page logs anglers who land both permit in one trip, by month (13 numbered members, Oct 2024 to Apr 2026). Updates go to Instagram, Facebook and YouTube.",
+   "ig": "flyfishingoman"
   }
  ]
 }
