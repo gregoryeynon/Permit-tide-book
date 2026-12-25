@@ -1,5 +1,5 @@
 // Permit Tide Book offline support. With every upload, bump CACHE here, "v" in version.json and PTB_BUILD in index.html.
-const CACHE = "ptb-89";
+const CACHE = "ptb-90";
 const CORE = [
   "./",
   "./index.html",
