@@ -173,6 +173,13 @@ body>.cover{order:1}
 body>.mwrap{order:2}
 body>header.top{order:3}
 body>#gosec{order:4}
+#monsec{order:4}
+.mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:12px 0 4px}
+#mbreg .chip{min-height:40px;padding:0 14px;font-size:14px}
+.mrow .mbest{color:var(--mute)}.mrow .mbest b{color:var(--ink)}
+.mrow .mgo{margin-top:8px;min-height:40px}
+.mwait{display:flex;gap:10px;align-items:center;color:var(--mute);margin-top:14px}
+
 .tide{background:linear-gradient(170deg,var(--flat) 0%,var(--flat2) 100%)}
 .tide .bar{margin-top:0}
 .mission h2{margin:0}
@@ -909,6 +916,16 @@ body>nav.quick{order:3}
  </div>
 </section>
 
+<section class="band" id="monsec" aria-labelledby="monT">
+ <div class="wrap">
+  <h2 id="monT">Best this month</h2>
+  <p class="note">Pick a month and every destination is ranked for it, using the same score as <b>Month by month</b> in each destination guide: the average of that month's weekly scores for season, typical weather, tides and moon, high sun and the best guide there. Filter by region, then tap a destination to open its guide. For our editorial picks, see Plan the year.</p>
+  <div class="mbar"><label for="mbSel" class="wlab">Month<select id="mbSel"></select></label></div>
+  <div class="chips" id="mbreg" role="group" aria-label="Region"></div>
+  <div class="rank" id="mbrank" aria-live="polite"></div>
+ </div>
+</section>
+
 <section class="band" id="tripsec" style="order:4">
  <div class="wrap">
   <h2>Trip card</h2>
@@ -1522,7 +1539,7 @@ function render(){const dest=D();save();PTBC.dest(dest.id);$("dest").value=dest.
  $("verdict").innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><div class="num" style="font-size:22px;font-weight:600">${word}</div><div class="score">${big}<small class="nw">${unit}</small></div></div>${moonSVG(md.elong,64,dark)}</div>${brk}
  <dl class="kv"><dt>Moon</dt><dd>${phaseName}, ${Math.round(md.ill*100)}% lit</dd><dt>Sunrise</dt><dd class="nw">${fmtT(md.sun.rise,tz)}</dd><dt>Sunset</dt><dd class="nw">${fmtT(md.sun.set,tz)}</dd>${dest.st?`<dt>Tide range</dt><dd>${md.range.toFixed(2)} ft</dd><dt>Prime in good light</dt><dd>${wins.length?wins.map(w=>`<span class="nw">${esc(w)}</span>`).join(", "):"none"}</dd>`:`<dt>Tidal range</dt><dd>${TRTX[TRNG[dest.id]||"s"]}</dd>`}<dt>Season here</dt><dd>${["Off","Slow","Fair","Good","Peak"][Math.round(dest.season[S.m]/3*4)]} for ${dfmt(md.a+12*36e5,tz,{month:"long"})}</dd><dt>Non-fishing spouse</dt><dd><span class="stars" aria-label="${nfOf(dest.id)[0]} out of 5">${stars(nfOf(dest.id)[0])}</span> <span class="nfk">${esc(nfOf(dest.id)[1])}</span></dd></dl>
  ${cond}${ingrHTML(dest,md,Lv)}${flags}<p class="note"><b>${esc(dest.sp)}.</b> ${esc(dest.note)}</p>`;
- drawChart();renderCal();renderRank();renderCards();renderPlan();renderSarg();renderReports();if(typeof renderMags==="function")renderMags();renderWarn();if(typeof renderCompass==="function")renderCompass();renderFlies();renderCost();renderEat();renderBest1();renderRules();
+ drawChart();renderCal();renderRank();renderCards();renderPlan();renderSarg();renderReports();if(typeof renderMags==="function")renderMags();renderWarn();if(typeof renderCompass==="function")renderCompass();renderFlies();renderCost();renderEat();renderBest1();renderRules();try{mbRefresh();}catch(e){}
  if($("logsec").contains(document.activeElement)&&lastId)$("logins").innerHTML=insightsHTML();else renderLog();
  fcStatus();scheduleLive();renderGuide();}
 function renderCal(){const dest=D(),arr=monthModels(dest,S.y,S.m),tz=dest.tz,dark=isDark(),lv=arr.map(md=>liveDay(dest,md)),anyLive=lv.some(x=>x.live);
@@ -2963,6 +2980,41 @@ function airHTML(dest){if(dest.lat==null||dest.lon==null)return "";
   t+=`<img class="at" alt="" loading="lazy" decoding="async" draggable="false" src="${host}${z}/${ty}/${wx}" style="left:${((tx*256-x0)/512*100).toFixed(3)}%;top:${((ty*256-y0)/288*100).toFixed(3)}%" onerror="this.closest('.gd-air').classList.add('aerr')">`;}}
  const nm=dest.name.split(" (")[0];
  return `<a class="gd-air" href="${esc(airURL(dest))}" target="_blank" rel="noopener" aria-label="Open the ${esc(nm)} area in Google Earth">${t}<span class="am">Open the ${esc(nm)} area in Google Earth</span><span class="ae">Google Earth ↗</span><span class="ac">The ${esc(nm)} area from above. Tap to explore it in Google Earth.<small>Imagery: Esri, Maxar, Earthstar Geographics</small></span></a>`;}
+// Best this month (build 89): ranks every destination for a month you pick. A month's score is the average of the
+// weekly scores (Monday weeks counted in the month their Thursday falls in), the same numbers as Month by month in each guide.
+const MB={m:null,reg:"All",key:"",res:null,job:null,seen:false,all:false};
+function mbMonths(){const t0=gMonday(),out=[],seen={};for(let k=0;k<53;k++){const th=new Date(t0+(k*7+3)*864e5),y=th.getUTCFullYear(),m=th.getUTCMonth(),id=y*12+m;if(!seen[id]){seen[id]=1;out.push({id,y,m,ws:[]});}out.find(o=>o.id===id).ws.push(t0+k*7*864e5);}return out.slice(0,12);}
+function mbKey(mo){return[mo.id,mo.ws[0],S.spouse?1:0,LODGES.length,U.m?1:0].join("|");}
+function mbCompute(mo){const key=mbKey(mo);if(MB.key===key&&MB.res)return mbShow(mo);
+ const job={};MB.job=job;MB.res=null;$("mbrank").innerHTML=`<div class="mwait" role="status"><span class="gd-spin" aria-hidden="true"></span>Scoring ${DEST.length} destinations for ${esc(MN[mo.m])}…</div>`;
+ const res=[];let i=0;const step=()=>{if(MB.job!==job)return;const end=Math.min(DEST.length,i+5);
+  for(;i<end;i++){const dest=DEST[i];let n=0,tot=0,sea=0,tm=0,best=null;
+   mo.ws.forEach(t=>{const d=new Date(t),r=evalDest(dest,d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate(),7);n++;tot+=r.total;sea+=r.sea;tm+=r.tm;if(!best||r.total>best.s)best={t,s:r.total};});
+   res.push({dest,s:Math.round(tot/n),sea:sea/n,tm:tm/n,best});}
+  if(i<DEST.length){setTimeout(step,0);return;}
+  res.sort((a,b)=>b.s-a.s||b.sea-a.sea);MB.res=res;MB.key=key;MB.job=null;mbShow(mo);};
+ setTimeout(step,0);}
+function mbShow(mo){const el=$("mbrank");if(!el||!MB.res)return;const rows=MB.res.filter(r=>MB.reg==="All"||r.dest.region===MB.reg);
+ const m=(lab,v)=>`<div class="meter"><span style="text-align:left;color:var(--mute)">${lab}</span><b><i style="width:${Math.round(v)}%"></i></b><span>${Math.round(v)}</span></div>`;
+ const row=(r,i)=>`<div class="row mrow${i===0?" top1":""}"><div class="n">${i+1}</div><div><h3>${esc(r.dest.name)}${sargChip(r.dest.id,mo.m)} <span class="tag">${r.s}</span>${r.dest.wild?' <span class="tag wildt">Wild card</span>':""}</h3><p class="spx">${esc(r.dest.sp)} · ${esc(r.dest.region)}</p><p><b>${esc(gSeasW(r.sea*3/100))} season</b> in ${esc(MN[mo.m])}.</p><p class="mbest">Best week: <b>${esc(gRange(r.best.t))}</b> (${r.best.s})</p><button type="button" class="mgo" data-mbg="${r.dest.id}">Open the ${esc(r.dest.name.split(" (")[0].split(",")[0])} guide</button></div><div class="meters">${m("Season",r.sea)}${m("Tides/moon",r.tm)}${m("Month",r.s)}</div></div>`;
+ const top=rows.slice(0,10),rest=rows.slice(10);
+ el.innerHTML=rows.length?top.map(row).join("")+(rest.length?`<details class="gd-more"${MB.all?" open":""}><summary>Show the other ${rest.length}</summary><div class="rank">${rest.map((r,k)=>row(r,k+10)).join("")}</div></details>`:""):`<p class="note">No destinations in this region.</p>`;}
+function mbRender(force){const sel=$("mbSel");if(!sel)return;const ms=mbMonths();
+ if(!sel.options.length||force==="opts"){sel.innerHTML=ms.map(o=>`<option value="${o.id}">${esc(MN[o.m])} ${o.y}</option>`).join("");}
+ if(MB.m==null||!ms.some(o=>o.id===MB.m))MB.m=ms[0].id;sel.value=String(MB.m);
+ const regs=["All"].concat(REGIONS.filter(r=>DEST.some(d=>d.region===r)));
+ $("mbreg").innerHTML=regs.map(r=>`<button class="chip" type="button" data-mbr="${esc(r)}" aria-pressed="${r===MB.reg}">${esc(r)}</button>`).join("");
+ mbCompute(ms.find(o=>o.id===MB.m));}
+(function(){const sec=$("monsec");if(!sec)return;
+ const go=()=>{if(!MB.seen){MB.seen=true;mbRender();}};
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();go();}},{rootMargin:"600px 0px"});io.observe(sec);}else go();
+ sec.addEventListener("change",e=>{if(e.target.id==="mbSel"){MB.m=+e.target.value;MB.all=false;mbRender();}});
+ sec.addEventListener("toggle",e=>{if(e.target.matches&&e.target.matches("details.gd-more"))MB.all=e.target.open;},true);
+ sec.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.mbr){MB.reg=b.dataset.mbr;MB.all=false;mbRender();return;}
+  if(b.dataset.mbg)openGuide(b.dataset.mbg);});
+ const sp=$("spouse");if(sp)sp.addEventListener("change",()=>{if(MB.seen)mbRender();});})();
+function mbRefresh(){if(MB.seen&&MB.res&&!MB.job){const mo=mbMonths().find(o=>o.id===MB.m);if(mo&&mbKey(mo)!==MB.key)mbCompute(mo);}}
 function openGuide(id,o){o=o||{};const dest=DEST.find(d=>d.id===id);const sec=$("destsec");if(!dest||!sec)return;
  GD.id=id;GD.open=true;sec.hidden=false;renderGuide(true);PTBC.guide(id);
  try{const h="#guide="+id;if(location.hash!==h)history.replaceState(null,"",location.pathname+location.search+h);}catch(e){}
@@ -3085,7 +3137,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
   document.addEventListener("click",e=>{if(!pan.hidden&&!box.contains(e.target))shut();});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!pan.hidden){shut();btn.focus();}});
   return{open,shut,fine};})();
- const M=[["best1","Today's best pick"],["tidesec","Tides, moon & wind"],["gosec","Where to go this week"],["tripsec","Trip card"],["costsec","What a trip costs"],["repsec","Latest fishing reports"],["calsec","Month calendar"],["year","Plan the year"],["sargsec","Sargassum calendar"],"-",["lodgesec","Lodges & guides"],["eat","Where to stay & eat"],["flytop","Top 3 flies"],["flies","Custom fly tiers"],"-",["logsec","Permit log"],["goalsec","Running total & goals"],["drillsec","Casting drills"],["rulesec","Rules & release"],["supsec","Support the Tide Book"],["sharesec","Share the app"],["howsec","How this works"]];
+ const M=[["best1","Today's best pick"],["tidesec","Tides, moon & wind"],["gosec","Where to go this week"],["monsec","Best this month"],["tripsec","Trip card"],["costsec","What a trip costs"],["repsec","Latest fishing reports"],["calsec","Month calendar"],["year","Plan the year"],["sargsec","Sargassum calendar"],"-",["lodgesec","Lodges & guides"],["eat","Where to stay & eat"],["flytop","Top 3 flies"],["flies","Custom fly tiers"],"-",["logsec","Permit log"],["goalsec","Running total & goals"],["drillsec","Casting drills"],["rulesec","Rules & release"],["supsec","Support the Tide Book"],["sharesec","Share the app"],["howsec","How this works"]];
  const bar=document.createElement("div");bar.className="jbar";bar.setAttribute("role","navigation");bar.setAttribute("aria-label","Sections");
  bar.innerHTML=`<button class="jt" type="button" aria-label="Back to top">Permit Tide Book</button><button class="jbtn" type="button" data-go="tidesec">Tides</button><button class="jbtn pri" type="button" aria-expanded="false" aria-controls="jmenu">Jump to ▾</button>`;
  const menu=document.createElement("div");menu.className="jmenu";menu.id="jmenu";menu.hidden=true;
