@@ -597,6 +597,13 @@ body>nav.quick{order:3}
 .gd-kick{margin:18px 0 2px;font-size:13px;font-weight:700;color:var(--acct);text-transform:uppercase;letter-spacing:.05em}
 .gd-name{font-size:clamp(32px,4.8vw,48px);margin:0 0 4px}
 .gd-name .beer{vertical-align:middle;margin-left:10px}
+.gd-air{position:relative;display:block;margin:14px 0 4px;max-width:560px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#0f4b55,#06808a 55%,#bdf1e7);text-decoration:none;color:#fff;box-shadow:0 1px 0 var(--line)}
+.gd-air .at{position:absolute;width:50%;height:88.889%;max-width:none;display:block;image-rendering:auto}
+.gd-air .ac{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.62));font-size:14px;font-weight:600;line-height:1.3;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.gd-air .ac small{display:block;font-weight:400;font-size:11px;opacity:.85;margin-top:2px}
+.gd-air .ae{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.55);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
+.gd-air.aerr .at{display:none}.gd-air .am{display:none;position:absolute;inset:0;align-items:center;justify-content:center;padding:16px;text-align:center;font-size:14px}.gd-air.aerr .am{display:flex}
+.gd-air:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .gd-sub{margin:0;color:var(--mute);font-size:15px}
 .gd-nav{display:flex;gap:6px;overflow-x:auto;padding:2px 1px 6px;margin:14px 0 0;scrollbar-width:none}
 .gd-nav::-webkit-scrollbar{display:none}
@@ -2905,7 +2912,7 @@ function renderGuide(force){const sec=$("destsec");if(!sec||!GD||!GD.open)return
  const z=sargZ(id),rules=rulesOf(dest),reps=repItems(id,30).slice(0,3),mags=magItems(id).slice(0,3);
  const link=(u,t)=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
  const sel=$("gdSel");if(sel&&!sel.options.length)sel.innerHTML=gSelHTML();if(sel)sel.value=id;
- $("gdBody").innerHTML=`<div class="gd-head"><p class="gd-kick">Destination guide · the next 12 months</p><h2 class="gd-name">${esc(dest.name)}${beerChip(id)}</h2><p class="gd-sub">${esc(dest.sp)} · ${esc(dest.region)}${dest.wild?' · <span class="tag wildt">Wild card</span>':""} · Non-fishing spouse <span class="stars" aria-label="${nfOf(id)[0]} out of 5">${stars(nfOf(id)[0])}</span></p></div>
+ $("gdBody").innerHTML=`<div class="gd-head"><p class="gd-kick">Destination guide · the next 12 months</p><h2 class="gd-name">${esc(dest.name)}${beerChip(id)}</h2><p class="gd-sub">${esc(dest.sp)} · ${esc(dest.region)}${dest.wild?' · <span class="tag wildt">Wild card</span>':""} · Non-fishing spouse <span class="stars" aria-label="${nfOf(id)[0]} out of 5">${stars(nfOf(id)[0])}</span></p>${airHTML(dest)}</div>
  <div class="gd-nav" role="group" aria-label="Jump within this guide">${[["best","Best time"],["months","Months"],["weeks","Weeks"],["tides","Tides & sun"],["guides","Guides & lodges"],["eat",st.length?"Stay & eat":"Eat"],["flies","Flies"],["cost","Cost"],["rules","Rules"],["gearlist","Gear lists"]].map(([k,t])=>`<button type="button" data-gj="${k}">${esc(t)}</button>`).join("")}</div>
  <div class="gd-sec" id="g-best">
   <div class="gd-hero">
@@ -2943,6 +2950,19 @@ function renderGuide(force){const sec=$("destsec");if(!sec||!GD||!GD.open)return
  <div class="tc-act gd-end"><button type="button" class="pri" data-gopen="1">Open ${esc(dest.name.split(" (")[0].split(",")[0])} in the tide book</button><button type="button" data-gj="best">Back to the top of the guide</button><button type="button" data-gclose="1">Close the guide</button></div>`;gSchLoad(dest);}
 function gFill(d){const box=d.querySelector(".gwd");if(!box||box.dataset.done)return;const dest=DEST.find(x=>x.id===GD.id),G=dest&&GD.cache[dest.id];if(!G)return;
  const w=G.W[+d.dataset.k];if(!w)return;box.innerHTML=gDays(dest,w);box.dataset.done="1";}
+// Aerial view (build 89). Live Esri World Imagery tiles, shown not stored, framed on the destination area; tap opens Google Earth.
+// Zoom per destination: 10 shows about 75 km across, 11 about 38 km, 12 about 19 km. No flats are marked or named (no DIY spots).
+const AIRZ={kw:10,bb:10,tur:10,pa:10,tob:12,asc:10,esb:10,jdr:10,zap:10,stb:10,exm:10,oman:10,sau:10,roq:10,anu:10,uni:12,hin:10,cy:10,wes:10,ber:10,andr:10,ack:10,aba:10,ijv:10,crom:10,ncal:10};
+function airURL(dest){const z=AIRZ[dest.id]||11,w=512*156543.03*Math.cos(dest.lat*Math.PI/180)/Math.pow(2,z);
+ return `https://earth.google.com/web/@${dest.lat},${dest.lon},0a,${Math.round(w*1.25)}d,35y,0h,0t,0r`;}
+function airHTML(dest){if(dest.lat==null||dest.lon==null)return "";
+ const z=AIRZ[dest.id]||11,n=Math.pow(2,z),la=Math.max(-85,Math.min(85,dest.lat))*Math.PI/180;
+ const px=(dest.lon+180)/360*n*256,py=(1-Math.log(Math.tan(la)+1/Math.cos(la))/Math.PI)/2*n*256;
+ const x0=px-256,y0=py-144,host="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/";
+ let t="";for(let ty=Math.floor(y0/256);ty*256<y0+288;ty++){if(ty<0||ty>=n)continue;for(let tx=Math.floor(x0/256);tx*256<x0+512;tx++){const wx=((tx%n)+n)%n;
+  t+=`<img class="at" alt="" loading="lazy" decoding="async" draggable="false" src="${host}${z}/${ty}/${wx}" style="left:${((tx*256-x0)/512*100).toFixed(3)}%;top:${((ty*256-y0)/288*100).toFixed(3)}%" onerror="this.closest('.gd-air').classList.add('aerr')">`;}}
+ const nm=dest.name.split(" (")[0];
+ return `<a class="gd-air" href="${esc(airURL(dest))}" target="_blank" rel="noopener" aria-label="Open the ${esc(nm)} area in Google Earth">${t}<span class="am">Open the ${esc(nm)} area in Google Earth</span><span class="ae">Google Earth ↗</span><span class="ac">The ${esc(nm)} area from above. Tap to explore it in Google Earth.<small>Imagery: Esri, Maxar, Earthstar Geographics</small></span></a>`;}
 function openGuide(id,o){o=o||{};const dest=DEST.find(d=>d.id===id);const sec=$("destsec");if(!dest||!sec)return;
  GD.id=id;GD.open=true;sec.hidden=false;renderGuide(true);PTBC.guide(id);
  try{const h="#guide="+id;if(location.hash!==h)history.replaceState(null,"",location.pathname+location.search+h);}catch(e){}
@@ -2984,7 +3004,7 @@ if(!framed&&"serviceWorker" in navigator&&(location.protocol==="https:"||locatio
 <script>
 // v38: auto-update. With every upload, bump PTB_BUILD here, "v" in version.json and CACHE in sw.js.
 (function(){
- const PTB_BUILD=88;
+ const PTB_BUILD=89;
  let framed=true;try{framed=window.self!==window.top;}catch(e){}
  if(framed||!("fetch" in window))return;
  const t0=Date.now(),fresh=()=>Date.now()-t0<15000;
