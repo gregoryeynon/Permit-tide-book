@@ -2969,7 +2969,7 @@ function gFill(d){const box=d.querySelector(".gwd");if(!box||box.dataset.done)re
  const w=G.W[+d.dataset.k];if(!w)return;box.innerHTML=gDays(dest,w);box.dataset.done="1";}
 // Aerial view (build 89). Live Esri World Imagery tiles, shown not stored, framed on the destination area; tap opens Google Earth.
 // Zoom per destination: 10 shows about 75 km across, 11 about 38 km, 12 about 19 km. No flats are marked or named (no DIY spots).
-const AIRZ={kw:10,bb:10,tur:10,pa:10,tob:12,asc:10,esb:10,jdr:10,zap:10,stb:10,exm:10,oman:10,sau:10,roq:10,anu:10,uni:12,hin:10,cy:10,wes:10,ber:10,andr:10,ack:10,aba:10,ijv:10,crom:10,ncal:10,amir:10,ragi:10};
+const AIRZ={kw:10,bb:10,tur:10,pa:10,tob:12,asc:10,esb:10,jdr:10,zap:10,stb:10,exm:10,oman:10,sau:10,roq:10,anu:10,uni:12,hin:10,cy:10,wes:10,ber:10,andr:10,ack:10,aba:10,ijv:10,crom:10,ncal:10,amir:12,ragi:12};
 function airURL(dest){const z=AIRZ[dest.id]||11,w=512*156543.03*Math.cos(dest.lat*Math.PI/180)/Math.pow(2,z);
  return `https://earth.google.com/web/@${dest.lat},${dest.lon},0a,${Math.round(w*1.25)}d,35y,0h,0t,0r`;}
 function airHTML(dest){if(dest.lat==null||dest.lon==null)return "";
