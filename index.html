@@ -506,6 +506,14 @@ a.beer:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .wxl li div{display:grid;gap:2px;font-size:15px}.wxl li b{font-size:15px}
 .wxnote{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin:0}
 .wxnote .wxi{color:var(--mute)}
+/* v93: ECMWF and GFS wind side by side */
+.mdl{margin:10px 4px 0}.mdl:empty{display:none}
+.mdl table{border-collapse:collapse;width:100%;font-size:14px}
+.mdl th,.mdl td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.mdl th{font-weight:600;color:var(--mute);font-size:13px}
+.mdl tr.split td{background:light-dark(#fbefd9,#3a2a10)}
+.mdl .spl{font-size:12px;font-weight:600;color:light-dark(#7a4b0c,#f3c77a)}
+.mdl p{margin:6px 0 0;font-size:13px;color:var(--mute)}
 .wxc{display:inline-flex;align-items:center;gap:4px;font:600 13px/1.2 Barlow,system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:3px 9px 3px 6px;border-radius:999px;white-space:nowrap;vertical-align:middle;margin-left:6px}
 .wxc .wxi{width:18px;height:12px}
 .wxc.fr{background:light-dark(#eef4ff,#14223a);color:light-dark(#1d4f9e,#9cc0ff);border:1px solid light-dark(#9dbdf0,#2c4f86)}
@@ -761,6 +769,7 @@ body>nav.quick{order:3}
     <div class="legend" id="legend"></div>
     <p class="fcstat" id="fcstat" aria-live="polite"></p>
     <p class="fcstat wlinks" id="wlinks"></p>
+    <div class="mdl" id="mdlcmp" aria-live="polite"></div>
     <p class="fcstat" id="omattr"><a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data by Open-Meteo.com</a></p>
    </div>
    <aside class="verdict" id="verdict" aria-live="polite"></aside>
@@ -1100,6 +1109,7 @@ body>nav.quick{order:3}
     <li><b>Your patterns.</b> Once you've logged 12 shots and 3 eats, the log turns into plain-language findings: the tide, wind, light, moon, time of day, flies and bottoms where you get eaten most, and where you don't. Findings need at least five shots behind them and are pulled toward your average when the numbers are thin. From 20 shots and 4 eats, your wind, sky and water patterns nudge your day scores, up to 18% either way.</li>
     <li><b>Catch cards.</b> Pick a logged eat or landed fish and a photo, and the app makes a branded image for Instagram or a story with the date, region, tide stage, moon and wind. It never shows a spot, and redrawing the photo strips its GPS data.</li>
     <li><b>Cold fronts and high wind.</b> The phone app reads a 16-day forecast for every destination. A cold front is flagged when the wind swings into the north (south below the equator) at 10 kt or more with cooler air, rising pressure or strong gusts behind it. High wind means 18 kt or more on average, or gusts to 28 kt. Front days count heavily against a day's score and the week's ranking, the one or two days behind a front count somewhat less, and windy days lose points too. Near the equator, where true fronts don't reach, only wind is flagged.</li>
+    <li><b>Wind by model.</b> With signal, the phone app shows the next 7 days of daytime wind (8 AM to 5 PM) from the two main global models, ECMWF and GFS, side by side. Days where they differ by 5 kt or more, or point the wind 60° or more apart, are marked Split: treat that wind as a guess. For fronts, each Atlantic destination links to the National Hurricane Center's offshore waters forecast for its area (Caribbean, Gulf and Straits of Florida, or SW Atlantic and Bahamas).</li>
     <li><b>Sargassum calendar.</b> Monthly levels (none, light, moderate, heavy) are our own read of the University of South Florida's monthly Sargassum Outlook bulletins and beach reports from recent big years, grouped by region. The floating crab marks heavy months, a cue to fish floating crab flies under the mats, in "Where to go", the permit year, the top card, the month calendar and the trip card. It is a guide to the season, not a forecast for a particular beach, and it does not change any scores.</li>
     <li><b>Rules.</b> The Keys get FWC's Special Permit Zone spawning closure (April 1 to July 31), the Western Dry Rocks closure and its five-year results, Biscayne National Park's bonefish closure (March 1 to May 31) and the shark findings; Belize gets its catch-and-release law and license. Release tips follow Bonefish &amp; Tarpon Trust's catch-and-release guidelines. Rules change, so check before you go.</li>
    <li><b>Permit log.</b> Stored only in this phone's browser storage, with no location, along with your goals. Eat-rate goals count once 10 shots are logged. Your best tide window needs 15 logged shots on tide-curve destinations and a tide stage at least 25% better than your average with 5 or more shots. Export a backup now and then.</li>
@@ -1539,7 +1549,7 @@ function render(){const dest=D();save();PTBC.dest(dest.id);$("dest").value=dest.
  $("verdict").innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><div class="num" style="font-size:22px;font-weight:600">${word}</div><div class="score">${big}<small class="nw">${unit}</small></div></div>${moonSVG(md.elong,64,dark)}</div>${brk}
  <dl class="kv"><dt>Moon</dt><dd>${phaseName}, ${Math.round(md.ill*100)}% lit</dd><dt>Sunrise</dt><dd class="nw">${fmtT(md.sun.rise,tz)}</dd><dt>Sunset</dt><dd class="nw">${fmtT(md.sun.set,tz)}</dd>${dest.st?`<dt>Tide range</dt><dd>${md.range.toFixed(2)} ft</dd><dt>Prime in good light</dt><dd>${wins.length?wins.map(w=>`<span class="nw">${esc(w)}</span>`).join(", "):"none"}</dd>`:`<dt>Tidal range</dt><dd>${TRTX[TRNG[dest.id]||"s"]}</dd>`}<dt>Season here</dt><dd>${["Off","Slow","Fair","Good","Peak"][Math.round(dest.season[S.m]/3*4)]} for ${dfmt(md.a+12*36e5,tz,{month:"long"})}</dd><dt>Non-fishing spouse</dt><dd><span class="stars" aria-label="${nfOf(dest.id)[0]} out of 5">${stars(nfOf(dest.id)[0])}</span> <span class="nfk">${esc(nfOf(dest.id)[1])}</span></dd></dl>
  ${cond}${ingrHTML(dest,md,Lv)}${flags}<p class="note"><b>${esc(dest.sp)}.</b> ${esc(dest.note)}</p>`;
- drawChart();renderCal();renderRank();renderCards();renderPlan();renderSarg();renderReports();if(typeof renderMags==="function")renderMags();renderWarn();if(typeof renderCompass==="function")renderCompass();renderFlies();renderCost();renderEat();renderBest1();renderRules();try{mbRefresh();}catch(e){}
+ drawChart();renderCal();renderRank();renderCards();renderPlan();renderSarg();renderReports();if(typeof renderMags==="function")renderMags();renderWarn();renderModels();if(typeof renderCompass==="function")renderCompass();renderFlies();renderCost();renderEat();renderBest1();renderRules();try{mbRefresh();}catch(e){}
  if($("logsec").contains(document.activeElement)&&lastId)$("logins").innerHTML=insightsHTML();else renderLog();
  fcStatus();scheduleLive();renderGuide();}
 function renderCal(){const dest=D(),arr=monthModels(dest,S.y,S.m),tz=dest.tz,dark=isDark(),lv=arr.map(md=>liveDay(dest,md)),anyLive=lv.some(x=>x.live);
@@ -2010,7 +2020,36 @@ function windLinks(){const el=$("wlinks");if(!el)return;const d=D();if(!d||d.lat
  const L=[["Windy",`https://www.windy.com/${la}/${lo}?${la},${lo},10`],["Ventusky",`https://www.ventusky.com/?p=${la};${lo};10&l=wind-10m`]];
  if(us)L.push(["NOAA forecast",`https://forecast.weather.gov/MapClick.php?lat=${la}&lon=${lo}`]);
  const k=la+lo;if(el.dataset.k===k)return;el.dataset.k=k;
- el.innerHTML=`Wind maps for ${esc(d.name)}: `+L.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(" · ");}
+ const off=offFor(d),a=([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`;
+ el.innerHTML=`Wind maps for ${esc(d.name)}: `+L.map(a).join(" · ")+(off.length?`<br>Fronts coming: ${off.map(x=>a(["NOAA offshore forecast, "+OFFN[x][0],OFFN[x][1]])).join(" · ")}. The synopsis at the top says when a cold front is on its way.`:"");}
+// v93: NOAA National Hurricane Center offshore waters forecasts, by the area that covers each destination.
+const OFFN={NT3:["Caribbean","https://www.nhc.noaa.gov/text/MIAOFFNT3.shtml"],NT4:["Gulf and Straits of Florida","https://www.nhc.noaa.gov/text/MIAOFFNT4.shtml"],NT5:["SW Atlantic and Bahamas","https://www.nhc.noaa.gov/text/MIAOFFNT5.shtml"]};
+const OFFD={kw:["NT4"],mk:["NT4"],bb:["NT4"],hol:["NT3","NT4"],ber:["NT5"],andr:["NT5"],ack:["NT5"],aba:["NT5"],gb:["NT5"],ragi:["NT5"],tci:["NT5"],crom:["NT5"]};
+function offFor(d){return OFFD[d.id]||(/^Atlantic/.test(d.sp||"")?["NT3"]:[]);}
+// v93: ECMWF and GFS side by side, from Open-Meteo: daytime (8 AM to 5 PM local) average wind for the next 7 days.
+const MDL=[["ecmwf_ifs025","ECMWF"],["gfs_seamless","GFS"]];
+const MC=LS("permitTB.mc")||{};
+async function loadModels(dest,force){const c=MC[dest.id];if(!force&&c&&Date.now()-c.t<3*36e5)return false;
+ const j=await getJSON(`${OM}?latitude=${dest.lat}&longitude=${dest.lon}&hourly=wind_speed_10m,wind_direction_10m&models=${MDL.map(m=>m[0]).join(",")}&wind_speed_unit=kn&timezone=auto&forecast_days=7${OMK}`);
+ const h=j&&j.hourly;if(!h||!h.time||!h.time.length)throw new Error("No model forecast returned");
+ const col=(v,m)=>h[v+"_"+m]||[],days={};
+ h.time.forEach((t,i)=>{t=String(t);const hr=+t.slice(11,13);if(!(hr>=8&&hr<=17))return;const o=days[t.slice(0,10)]||(days[t.slice(0,10)]={});
+  MDL.forEach(([m])=>{const w=col("wind_speed_10m",m)[i],dr=col("wind_direction_10m",m)[i];if(w==null||!isFinite(w))return;const r=o[m]||(o[m]={ws:[],wd:[]});r.ws.push(w);r.wd.push(dr);});});
+ const rows=Object.keys(days).sort().map(dk=>{const o=days[dk],r={d:dk};MDL.forEach(([m])=>{const x=o[m];if(x&&x.ws.length)r[m]=[x.ws.reduce((a,b)=>a+b,0)/x.ws.length,meanDir(x.wd)];});return r;}).filter(r=>MDL.some(([m])=>r[m]));
+ if(!rows.length)throw new Error("No model wind returned");
+ MC[dest.id]={t:Date.now(),rows};Object.keys(MC).sort((a,b)=>MC[b].t-MC[a].t).slice(6).forEach(k=>delete MC[k]);LS("permitTB.mc",MC);return true;}
+const dirGap=(a,b)=>{if(a==null||b==null)return 0;const x=Math.abs(a-b)%360;return x>180?360-x:x;};
+function renderModels(){const el=$("mdlcmp");if(!el)return;const dest=D();
+ if(HOSTED){el.innerHTML="";return;}
+ const c=MC[dest.id];let today="";try{today=new Date().toLocaleDateString("en-CA",{timeZone:dest.tz});}catch(e){}
+ const rows=c&&c.rows?c.rows.filter(r=>!today||r.d>=today).slice(0,7):[];if(!rows.length){el.innerHTML="";return;}
+ const [A,B]=MDL.map(m=>m[0]),cell=x=>x?`${Math.round(x[0])} kt ${compass(x[1])}`:"–";
+ const lab=dk=>new Date(dk+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"});
+ const day=dk=>new Date(dk+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"long",timeZone:"UTC"});
+ const split=r=>{const a=r[A],b=r[B];return!!(a&&b&&(Math.abs(a[0]-b[0])>=5||(Math.max(a[0],b[0])>=8&&dirGap(a[1],b[1])>=60)));};
+ const sp=rows.filter(split);
+ const sum=sp.length?`The models split on ${(n=>n.length<2?n.join(""):n.slice(0,-1).join(", ")+" and "+n[n.length-1])(sp.map(r=>day(r.d)))}, so the wind those days is a guess. Check again closer in.`:`The two models agree on the wind for the next ${rows.length} days, so this forecast is more trustworthy than usual.`;
+ el.innerHTML=`<h3 class="wxh">Wind by model, next ${rows.length} days</h3><table><thead><tr><th>Day</th><th>ECMWF</th><th>GFS</th></tr></thead><tbody>${rows.map(r=>`<tr${split(r)?' class="split"':""}><td>${esc(lab(r.d))}${split(r)?' <span class="spl">Split</span>':""}</td><td>${cell(r[A])}</td><td>${cell(r[B])}</td></tr>`).join("")}</tbody></table><p>${esc(sum)} Average wind from 8 AM to 5 PM local time. ECMWF (European) and GFS (American) are the two main global weather models, via Open-Meteo.</p>`;}
 function fcStatus(){const el=$("fcstat");if(!el)return;windLinks();
  if(HOSTED){el.textContent="Live forecast and water temperature run in the phone-app version. This hosted page can't reach outside weather services, so here the score uses tides, moon, light and typical weather.";return;}
  const dest=D(),f=FC[dest.id],w=WT[dest.id];let t;
@@ -2023,7 +2062,7 @@ let liveBusy=false,livePend=false;const LFAIL={};
 async function refreshLive(force){if(HOSTED){fcStatus();return;}if(liveBusy){livePend=true;return;}if(!ONLINE()){fcStatus();return;}
  const dest=D();if(!force&&LFAIL[dest.id]&&Date.now()-LFAIL[dest.id]<6e4){fcStatus();return;}
  liveBusy=true;fcStatus();let changed=false,failed=false;
- try{const r=await Promise.all([loadHourly(dest,force).catch(e=>{FCERR.h=e.message||"error";failed=true;return false;}),loadWater(dest,force).catch(()=>false),loadDaily(force).catch(e=>{FCERR.d=e.message||"error";return false;})]);changed=r.some(Boolean);}
+ try{const r=await Promise.all([loadHourly(dest,force).catch(e=>{FCERR.h=e.message||"error";failed=true;return false;}),loadWater(dest,force).catch(()=>false),loadModels(dest,force).catch(()=>false),loadDaily(force).catch(e=>{FCERR.d=e.message||"error";return false;})]);changed=r.some(Boolean);}
  finally{liveBusy=false;}
  if(failed)LFAIL[dest.id]=Date.now();else delete LFAIL[dest.id];
  if(livePend){livePend=false;if(D()!==dest){render();return;}}
@@ -2288,6 +2327,7 @@ function wireLog(){
 // ---------- extra sources for v15 ----------
 SRC.push(
  ["Open-Meteo weather and marine forecast APIs","https://open-meteo.com/en/docs"],
+ ["NOAA National Hurricane Center offshore waters forecasts","https://www.nhc.noaa.gov/marine/"],
  ["NOAA CO-OPS data API (tide-gauge water temperature)","https://tidesandcurrents.noaa.gov/api/"],
  ["Florida Sportsman: Keys permit tide heights (oceanside 1.8 ft, Gulfside 1.4–1.6 ft)","https://www.floridasportsman.com/editorial/sportfish_pompano_ffs_9710_top/401641"],
  ["Florida Sportsman: Permit fishing in the Keys (high tides, mild winds, hot midday lows)","https://www.floridasportsman.com/editorial/permit-fishing-in-the-keys/401411"],
